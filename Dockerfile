@@ -9,4 +9,4 @@ RUN python -m pip install --no-cache-dir . gunicorn==27.0.1 packaging==26.3 \
 USER user
 WORKDIR /home/user
 EXPOSE 7860
-CMD ["gunicorn", "--bind", "0.0.0.0:7860", "--workers", "2", "--timeout", "20", "--limit-request-line", "2048", "policyweave.demo:app"]
+CMD ["sh", "-c", "exec gunicorn --bind \"0.0.0.0:${PORT:-7860}\" --workers 2 --timeout 20 --limit-request-line 2048 policyweave.demo:app"]

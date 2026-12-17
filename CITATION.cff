@@ -5,10 +5,12 @@ type: software
 authors:
   - family-names: Bhatt
     given-names: Atharv
-version: "0.3.0rc1"
+version: "0.3.0"
 license: MIT
 keywords:
   - Web interoperability
   - conformance testing
   - AIPREF
   - Content Signals
+repository-code: "https://github.com/atharvv04/PolicyWeave"
+url: "https://policyweave.onrender.com"

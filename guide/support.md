@@ -1,6 +1,6 @@
 # Protocol support and comparison scope
 
-Atharv Bhatt · 0.3.0rc1 · [PolicyWeave](../README.md)
+Atharv Bhatt · 0.3.0 · [PolicyWeave](../README.md)
 
 ## Implementation boundary
 

@@ -1,8 +1,8 @@
 # Maintaining PolicyWeave
 
-Atharv Bhatt · 0.3.0rc1 · [MIT](LICENSE)
+Atharv Bhatt · 0.3.0 · [MIT](LICENSE)
 
-Use the public host's issue tracker after publication. Give the software version, suite ID, platform, a minimal synthetic input, observed and expected behavior and a primary-source section. Omit real user data, authentication material and private hosts. For sensitive reports use the host's private security channel if enabled. Do not post exploitable details or credentials publicly.
+Use [GitHub Issues](https://github.com/atharvv04/PolicyWeave/issues). Give the software version, suite ID, platform, a minimal synthetic input, observed and expected behavior and a primary-source section. Omit real user data, authentication material and private hosts. For sensitive reports use the host's private security channel if enabled. Do not post exploitable details or credentials publicly.
 
 A proposed change should include an offline regression, documentation and a note distinguishing a source rule from a research assumption. Run `python -m pytest -q` and `policyweave reproduce`. For semantic changes compare the full trace, explain each changed ID, preserve the original files under their version and publish a separately identified profile. Submit contributions under the project's MIT terms only if you have the rights.
 

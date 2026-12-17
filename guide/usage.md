@@ -1,6 +1,6 @@
 # Inspect a task or a finite domain
 
-Atharv Bhatt · [PolicyWeave](../README.md) · 0.3.0rc1
+Atharv Bhatt · [PolicyWeave](../README.md) · 0.3.0
 
 ## One task
 

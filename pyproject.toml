@@ -4,13 +4,18 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "policyweave"
-version = "0.3.0rc1"
+version = "0.3.0"
 authors = [{name = "Atharv Bhatt"}]
 license = {file = "LICENSE"}
 description = "Offline interoperability fixtures and diagnostics for Web AI usage signals"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = ["http-sf==1.5.0", "typing_extensions==4.16.0"]
+
+[project.urls]
+Repository = "https://github.com/atharvv04/PolicyWeave"
+Demo = "https://policyweave.onrender.com"
+Documentation = "https://github.com/atharvv04/PolicyWeave/blob/main/guide/cases.md"
 
 [project.scripts]
 policyweave = "policyweave.cli:main"

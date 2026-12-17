@@ -1,24 +1,25 @@
 # Hosting the PolicyWeave workbench
 
-## Local review
+Atharv Bhatt · 0.3.0 · [Source](https://github.com/atharvv04/PolicyWeave) · [Public workbench](https://policyweave.onrender.com)
 
-Install the unpacked release with `python -m pip install .`. Run `policyweave demo` and open [the loopback site](http://127.0.0.1:7860/). Change the local port with `--port 7861`. Stop with Ctrl+C. The local server is for individual use. A local run does not provide public review access.
+## Render Docker web service
 
-## Public review after author approval
+1. Connect the public GitHub repository as a Docker web service. Use the main branch, repository root and ./Dockerfile. Leave the Docker command override empty. The image installs the package and Gunicorn 27.0.1, checks dependencies and runs as a non-root user. No app tokens, persistent storage or external fetch configuration are needed.
+2. Use the host-provided PORT. Gunicorn binds to 0.0.0.0 on that port. The default [Render web service port](https://render.com/docs/web-services#port-binding) is 10000. The Docker EXPOSE value documents the 7860 fallback when PORT is unset or empty. Use / for the HTTP health check. Keep the app at the site root.
+3. Check the deployed commit in Events, the listening address in logs and the version shown in the header or /api/cases. A source push may not be live yet. If auto-deploy is off, deploy the chosen commit manually. An idle instance may take time to start. Recheck signed out after restart.
+4. If the build fails, inspect the first failing install or dependency check. If the server is unreachable, inspect the binding and worker logs, health path and any command override. Avoid logging request bodies. Use the previous verified revision for rollback if necessary.
 
-Use the **clean release export only**. Never upload the research workspace, credentials, unapproved licenses, archives or deployment logs. Atharv Bhatt approved MIT for project-owned material. Check the content and access rights of the exported tree.
+## Local checks
 
-The public server uses [Gunicorn](https://pypi.org/project/gunicorn/27.0.1/), a non-root process, port 7860 and the packaged static assets. A Linux Docker smoke test from the unpacked release directory is:
+Install with `python -m pip install .` then use `policyweave demo` at [127.0.0.1:7860](http://127.0.0.1:7860/). The local development server deliberately stays on loopback. Stop with Ctrl+C. To test the container with and without PORT, run each server separately and open its mapped port.
 
 ```sh
 docker build -t policyweave-demo .
-docker run --rm --publish 127.0.0.1:7860:7860 policyweave-demo
+docker run --rm -e PORT=10000 -p 127.0.0.1:10000:10000 policyweave-demo
+docker run --rm -p 127.0.0.1:7860:7860 policyweave-demo
 ```
 
-1. Sign in to [Hugging Face Spaces](https://huggingface.co/new-space). Create a **public** Space with the Docker SDK and blank template. Select free CPU only if available. Do not select a paid upgrade.
-2. In Files, upload the release tree at its root, replacing the template README and Dockerfile. Keep the README front matter with `sdk: docker` and `app_port: 7860`. Include pyproject.toml, LICENSE, NOTICE.md and the full packaged policyweave directory including resources and static assets. No application secrets, external API credentials or persistence are needed. See [Docker Spaces](https://huggingface.co/docs/hub/spaces-sdks-docker).
-3. Wait for the build and Running status. Inspect logs for startup errors. Copy the direct HTTPS app URL from the Space. In a signed-out browser use both the direct URL and the public Space page. Verify the actions below. Record the URL, deployed revision and UTC check time before adding availability links to the submission. Check again before review. Free services may sleep or change terms.
-4. If hosting elsewhere, use the same container behind a TLS reverse proxy with request throttling, a 16 KiB JSON body limit, timeouts and no request-body logging. Keep the demo at the web root. Check host logging and retention separately.
+The existing Docker Spaces README metadata remains compatible with the 7860 fallback. Render is the deployed service. Use only the sanitized software repository for deployment.
 
 ## Acceptance checks
 

@@ -1,6 +1,6 @@
 # Observation provenance and release boundary
 
-Atharv Bhatt · [PolicyWeave](../README.md) · 0.3.0rc1
+Atharv Bhatt · [PolicyWeave](../README.md) · 0.3.0
 
 The [derived audit ledger](archive-provenance.json) is background for this software. The conformance tests and demo use authored inputs. Raw archived Web pages, response bodies, cookie headers, network addresses, historical credentials, source mirrors, full request data and the private study pipeline are outside the release. Redistribution rights and privacy were not established for raw captures. This ledger allows recounting and later hash comparison by anyone already holding a capture. A checksum cannot recover a body, validate its interpretation or prove that a live site is unchanged. No intact Web dataset is offered.
 
