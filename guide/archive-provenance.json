@@ -1,0 +1,3242 @@
+[
+  {
+    "episode": "A-original",
+    "origin": "https://aljazeera.com",
+    "frame_id": "aljazeera.com",
+    "policy_observations": [
+      {
+        "id": "aljazeera.com-01",
+        "started_at": "2026-10-24T12:46:08.255396+00:00",
+        "finished_at": "2026-10-24T12:46:10.743617+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "aljazeera.com-02",
+        "started_at": "2026-10-24T12:46:10.746451+00:00",
+        "finished_at": "2026-10-24T12:46:11.713490+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 1834,
+        "sha256": "acc9277095a2c055bd1c8bdb9dd2dc3256b884456112557b6c3e2c68eaf44540"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://apnews.com",
+    "frame_id": "apnews.com",
+    "policy_observations": [
+      {
+        "id": "apnews.com-01",
+        "started_at": "2026-10-24T12:46:09.576375+00:00",
+        "finished_at": "2026-10-24T12:46:10.426494+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 1378,
+        "sha256": "cfc5a777ebf2a44330f6a07e6a16e41ab94e0d1c05a732012f08cf6f86451d6d"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://archive.org",
+    "frame_id": "archive.org",
+    "policy_observations": [
+      {
+        "id": "archive.org-01",
+        "started_at": "2026-10-24T12:46:21.698759+00:00",
+        "finished_at": "2026-10-24T12:46:23.163628+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 238,
+        "sha256": "83e00f46c71e9fa872694af73fa9c15a615b9052b2f10820a3d146bc506c6161"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://bbc.com",
+    "frame_id": "bbc.com",
+    "policy_observations": [
+      {
+        "id": "bbc.com-01",
+        "started_at": "2026-10-24T12:46:04.667995+00:00",
+        "finished_at": "2026-10-24T12:46:08.782246+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "bbc.com-02",
+        "started_at": "2026-10-24T12:46:08.785518+00:00",
+        "finished_at": "2026-10-24T12:46:09.568395+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 6169,
+        "sha256": "37a8567b049d9a34ca7b7dcb420ed3b8cbd929f1720a1c57c03ad28a1efec0b7"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://cam.ac.uk",
+    "frame_id": "cam.ac.uk",
+    "policy_observations": [
+      {
+        "id": "cam.ac.uk-01",
+        "started_at": "2026-10-24T12:46:14.339578+00:00",
+        "finished_at": "2026-10-24T12:46:15.467382+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "cam.ac.uk-02",
+        "started_at": "2026-10-24T12:46:15.470318+00:00",
+        "finished_at": "2026-10-24T12:46:16.571766+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2027,
+        "sha256": "773fb8d35bb9a39d35335ee6db8dc5c912d2aacbfb823152d9c61cd647dd902d"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://cnn.com",
+    "frame_id": "cnn.com",
+    "policy_observations": [
+      {
+        "id": "cnn.com-01",
+        "started_at": "2026-10-24T12:46:10.092549+00:00",
+        "finished_at": "2026-10-24T12:46:10.762136+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "cnn.com-02",
+        "started_at": "2026-10-24T12:46:10.765266+00:00",
+        "finished_at": "2026-10-24T12:46:12.040052+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 3704,
+        "sha256": "b6cf25ecc82c7881ee486c77f58af3c085f7aa7169e962c14d0cbaec2580bd85"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://dw.com",
+    "frame_id": "dw.com",
+    "policy_observations": [
+      {
+        "id": "dw.com-01",
+        "started_at": "2026-10-24T12:46:10.456166+00:00",
+        "finished_at": "2026-10-24T12:46:11.966529+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "dw.com-02",
+        "started_at": "2026-10-24T12:46:11.970331+00:00",
+        "finished_at": "2026-10-24T12:46:12.798781+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2874,
+        "sha256": "f7daa7ad2ba66d113657a45c8ef5269c60701e204bee0c0560f196b3b985c98c"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://europa.eu",
+    "frame_id": "europa.eu",
+    "policy_observations": [
+      {
+        "id": "europa.eu-01",
+        "started_at": "2026-10-24T12:46:19.162118+00:00",
+        "finished_at": "2026-10-24T12:46:20.934455+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 4930,
+        "sha256": "bede8dd1fdd4b10f8a4ba2f0087e13cce1d83a52c192323b7959fd8213aeeb31"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://flickr.com",
+    "frame_id": "flickr.com",
+    "policy_observations": [
+      {
+        "id": "flickr.com-01",
+        "started_at": "2026-10-24T12:46:25.656629+00:00",
+        "finished_at": "2026-10-24T12:46:26.958232+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2210,
+        "sha256": "93b2b4f0def4c7f2ba6075d6197551381b20997ec9812d1de87e9a18b9b1a068"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://france24.com",
+    "frame_id": "france24.com",
+    "policy_observations": [
+      {
+        "id": "france24.com-01",
+        "started_at": "2026-10-24T12:46:10.787220+00:00",
+        "finished_at": "2026-10-24T12:46:12.135486+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "france24.com-02",
+        "started_at": "2026-10-24T12:46:12.139855+00:00",
+        "finished_at": "2026-10-24T12:46:13.707630+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 12929,
+        "sha256": "e9c6fffa8dd78b8d26225f1a6631e52b301b9b90bd415c91ace82c640b47dd2f"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://github.com",
+    "frame_id": "github.com",
+    "policy_observations": [
+      {
+        "id": "github.com-01",
+        "started_at": "2026-10-24T12:45:59.968629+00:00",
+        "finished_at": "2026-10-24T12:46:00.994245+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 14540,
+        "sha256": "b622e2dd9b60e8540ffd1f4b0974c9dbee73bce606f9660c6344d09357889956"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://gitlab.com",
+    "frame_id": "gitlab.com",
+    "policy_observations": [
+      {
+        "id": "gitlab.com-01",
+        "started_at": "2026-10-24T12:46:00.165799+00:00",
+        "finished_at": "2026-10-24T12:46:01.341435+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 3230,
+        "sha256": "9e1e837e03b726eedb04c30b565e69068ccbb96c4d12c7c090d9affcf54f5eb0"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://harvard.edu",
+    "frame_id": "harvard.edu",
+    "policy_observations": [
+      {
+        "id": "harvard.edu-01",
+        "started_at": "2026-10-24T12:46:14.692797+00:00",
+        "finished_at": "2026-10-24T12:46:15.837712+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "harvard.edu-02",
+        "started_at": "2026-10-24T12:46:15.841127+00:00",
+        "finished_at": "2026-10-24T12:46:16.798589+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 748,
+        "sha256": "14353df5d44dabd47535f2f91e1fbfdf3e0cc8de10bfe8f5d79e11b1d9cc2474"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://ietf.org",
+    "frame_id": "ietf.org",
+    "policy_observations": [
+      {
+        "id": "ietf.org-01",
+        "started_at": "2026-10-24T12:45:57.031534+00:00",
+        "finished_at": "2026-10-24T12:45:58.195157+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "ietf.org-02",
+        "started_at": "2026-10-24T12:45:58.197758+00:00",
+        "finished_at": "2026-10-24T12:45:59.146310+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 51,
+        "sha256": "ab0325f3171f1f1e6e221b92ec6c86909ea782804d5cf35f1802542cd78ef377"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://kernel.org",
+    "frame_id": "kernel.org",
+    "policy_observations": [
+      {
+        "id": "kernel.org-01",
+        "started_at": "2026-10-24T12:46:02.505107+00:00",
+        "finished_at": "2026-10-24T12:46:03.918881+00:00",
+        "status": 404,
+        "complete": true,
+        "bytes": 146,
+        "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0"
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://loc.gov",
+    "frame_id": "loc.gov",
+    "policy_observations": [
+      {
+        "id": "loc.gov-01",
+        "started_at": "2026-10-24T12:46:17.464887+00:00",
+        "finished_at": "2026-10-24T12:46:18.325048+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "loc.gov-02",
+        "started_at": "2026-10-24T12:46:18.328915+00:00",
+        "finished_at": "2026-10-24T12:46:19.141743+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 482,
+        "sha256": "994f1660f526307cafb387d72d060c4691731bc3dea614961dc3e0cc2a5c9121"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://medium.com",
+    "frame_id": "medium.com",
+    "policy_observations": [
+      {
+        "id": "medium.com-01",
+        "started_at": "2026-10-24T12:46:20.953797+00:00",
+        "finished_at": "2026-10-24T12:46:21.768937+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 884,
+        "sha256": "fe87c9fc79edeba118b4f5184b2472913f4057172783cf4bd4dae7c997c16e74"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://mit.edu",
+    "frame_id": "mit.edu",
+    "policy_observations": [
+      {
+        "id": "mit.edu-01",
+        "started_at": "2026-10-24T12:46:12.068405+00:00",
+        "finished_at": "2026-10-24T12:46:13.020690+00:00",
+        "status": 302,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "mit.edu-02",
+        "started_at": "2026-10-24T12:46:13.024391+00:00",
+        "finished_at": "2026-10-24T12:46:14.321401+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 199,
+        "sha256": "bad4e8ead1b0414e6d9f15a570ae195b73c69f2fd02e3e2516e2991289675a47"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://mozilla.org",
+    "frame_id": "mozilla.org",
+    "policy_observations": [
+      {
+        "id": "mozilla.org-01",
+        "started_at": "2026-10-24T12:45:57.031439+00:00",
+        "finished_at": "2026-10-24T12:45:58.063181+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "mozilla.org-02",
+        "started_at": "2026-10-24T12:45:58.066700+00:00",
+        "finished_at": "2026-10-24T12:45:59.021613+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 66,
+        "sha256": "cf0fd2842659297b0d6fce407bed86bf424ae6666051b881dbd72e871d687fe3"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://nasa.gov",
+    "frame_id": "nasa.gov",
+    "policy_observations": [
+      {
+        "id": "nasa.gov-01",
+        "started_at": "2026-10-24T12:46:16.326920+00:00",
+        "finished_at": "2026-10-24T12:46:17.573938+00:00",
+        "status": 302,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "nasa.gov-02",
+        "started_at": "2026-10-24T12:46:17.577163+00:00",
+        "finished_at": "2026-10-24T12:46:18.527051+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 69,
+        "sha256": "44d72c5ad1a94bb45f25caaba917c39b39b383af3a121b59a5a7e46fbe3ccb05"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://noaa.gov",
+    "frame_id": "noaa.gov",
+    "policy_observations": [
+      {
+        "id": "noaa.gov-01",
+        "started_at": "2026-10-24T12:46:17.064700+00:00",
+        "finished_at": "2026-10-24T12:46:18.933198+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "noaa.gov-02",
+        "started_at": "2026-10-24T12:46:18.936767+00:00",
+        "finished_at": "2026-10-24T12:46:20.805891+00:00",
+        "status": 403,
+        "complete": true,
+        "bytes": 919,
+        "sha256": "ce2f1cdf4bb16343fc9ad53becb6a7e8055641dd9a36496655a9d3574b177fd7"
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://npr.org",
+    "frame_id": "npr.org",
+    "policy_observations": [
+      {
+        "id": "npr.org-01",
+        "started_at": "2026-10-24T12:46:06.931700+00:00",
+        "finished_at": "2026-10-24T12:46:07.815623+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "npr.org-02",
+        "started_at": "2026-10-24T12:46:07.818877+00:00",
+        "finished_at": "2026-10-24T12:46:10.068782+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 4736,
+        "sha256": "53f9d15a3e089e2df2e24dc31beef07de952703ea14defd9f2e96afea4edc651"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://nytimes.com",
+    "frame_id": "nytimes.com",
+    "policy_observations": [
+      {
+        "id": "nytimes.com-01",
+        "started_at": "2026-10-24T12:46:06.173156+00:00",
+        "finished_at": "2026-10-24T12:46:06.862912+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "nytimes.com-02",
+        "started_at": "2026-10-24T12:46:06.865993+00:00",
+        "finished_at": "2026-10-24T12:46:09.548570+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 8547,
+        "sha256": "04dee26f145ee77839c65ff45a4e1b887ae06be06b3b91fbc5043dc37277fcea"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://ox.ac.uk",
+    "frame_id": "ox.ac.uk",
+    "policy_observations": [
+      {
+        "id": "ox.ac.uk-01",
+        "started_at": "2026-10-24T12:46:13.738596+00:00",
+        "finished_at": "2026-10-24T12:46:15.084994+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "ox.ac.uk-02",
+        "started_at": "2026-10-24T12:46:15.088873+00:00",
+        "finished_at": "2026-10-24T12:46:16.275410+00:00",
+        "status": 403,
+        "complete": true,
+        "bytes": 5635,
+        "sha256": "9aea0a7e1bbb6a5ad18f6c905c798ae293d41dd54cc61eca52322e4869abc5ce"
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://pypi.org",
+    "frame_id": "pypi.org",
+    "policy_observations": [
+      {
+        "id": "pypi.org-01",
+        "started_at": "2026-10-24T12:46:02.007791+00:00",
+        "finished_at": "2026-10-24T12:46:03.813873+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 325,
+        "sha256": "fd0059b266de42bdf36a90dabb5dc5dbb91bfdf1580bd950be234b7634b13821"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://python.org",
+    "frame_id": "python.org",
+    "policy_observations": [
+      {
+        "id": "python.org-01",
+        "started_at": "2026-10-24T12:45:57.030215+00:00",
+        "finished_at": "2026-10-24T12:46:00.799925+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "python.org-02",
+        "started_at": "2026-10-24T12:46:00.803817+00:00",
+        "finished_at": "2026-10-24T12:46:01.654458+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 537,
+        "sha256": "18cb4cd525df8528491845e76f3af26c29c6795d02ea8133974d3b341a2ddd9f"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://readthedocs.org",
+    "frame_id": "readthedocs.org",
+    "policy_observations": [
+      {
+        "id": "readthedocs.org-01",
+        "started_at": "2026-10-24T12:46:01.022477+00:00",
+        "finished_at": "2026-10-24T12:46:01.855675+00:00",
+        "status": 307,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "readthedocs.org-02",
+        "started_at": "2026-10-24T12:46:01.859221+00:00",
+        "finished_at": "2026-10-24T12:46:03.606715+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 641,
+        "sha256": "e487fb28ff96a142113281b7d722e304561ac6c42048462af2b87941f7ac2abb"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://reddit.com",
+    "frame_id": "reddit.com",
+    "policy_observations": [
+      {
+        "id": "reddit.com-01",
+        "started_at": "2026-10-24T12:46:20.332430+00:00",
+        "finished_at": "2026-10-24T12:46:20.908271+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "reddit.com-02",
+        "started_at": "2026-10-24T12:46:20.911908+00:00",
+        "finished_at": "2026-10-24T12:46:21.677752+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 538,
+        "sha256": "41aea42110242175c7b4247f222fa95ac6caee62044af686b684785832781857"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://reuters.com",
+    "frame_id": "reuters.com",
+    "policy_observations": [
+      {
+        "id": "reuters.com-01",
+        "started_at": "2026-10-24T12:46:03.285544+00:00",
+        "finished_at": "2026-10-24T12:46:05.174418+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "reuters.com-02",
+        "started_at": "2026-10-24T12:46:05.178141+00:00",
+        "finished_at": "2026-10-24T12:46:06.135980+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 4627,
+        "sha256": "a6610234e4c1c34b9ea02a5e3af72dd4d219e2f3cd97ba6b1a7fe37166fa64a7"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://rfc-editor.org",
+    "frame_id": "rfc-editor.org",
+    "policy_observations": [
+      {
+        "id": "rfc-editor.org-01",
+        "started_at": "2026-10-24T12:45:58.544409+00:00",
+        "finished_at": "2026-10-24T12:45:59.191561+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "rfc-editor.org-02",
+        "started_at": "2026-10-24T12:45:59.194240+00:00",
+        "finished_at": "2026-10-24T12:46:00.273497+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 135,
+        "sha256": "df052cf390448ea2916ce4d3b5f6e42880cd246ea2bf1d5efce5596b1b2e3827"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://si.edu",
+    "frame_id": "si.edu",
+    "policy_observations": [
+      {
+        "id": "si.edu-01",
+        "started_at": "2026-10-24T12:46:17.590911+00:00",
+        "finished_at": "2026-10-24T12:46:19.532674+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "si.edu-02",
+        "started_at": "2026-10-24T12:46:19.535699+00:00",
+        "finished_at": "2026-10-24T12:46:21.669115+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2027,
+        "sha256": "773fb8d35bb9a39d35335ee6db8dc5c912d2aacbfb823152d9c61cd647dd902d"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://soundcloud.com",
+    "frame_id": "soundcloud.com",
+    "policy_observations": [
+      {
+        "id": "soundcloud.com-01",
+        "started_at": "2026-10-24T12:46:26.150633+00:00",
+        "finished_at": "2026-10-24T12:46:31.042960+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 1557,
+        "sha256": "5b1dabbd7efb0756df654e23cb2ab1b0e09f5cdb77e8688c978946d0908e492f"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://stackoverflow.com",
+    "frame_id": "stackoverflow.com",
+    "policy_observations": [
+      {
+        "id": "stackoverflow.com-01",
+        "started_at": "2026-10-24T12:46:19.365602+00:00",
+        "finished_at": "2026-10-24T12:46:20.283502+00:00",
+        "status": 403,
+        "complete": true,
+        "bytes": 5640,
+        "sha256": "04cddc3fe2b9f11c529b690758149ba85ca7a96fe817fbe39919b3719af598cd"
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://stanford.edu",
+    "frame_id": "stanford.edu",
+    "policy_observations": [
+      {
+        "id": "stanford.edu-01",
+        "started_at": "2026-10-24T12:46:12.828860+00:00",
+        "finished_at": "2026-10-24T12:46:14.461737+00:00",
+        "status": 308,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "stanford.edu-02",
+        "started_at": "2026-10-24T12:46:14.466763+00:00",
+        "finished_at": "2026-10-24T12:46:15.391843+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 197,
+        "sha256": "aadf777d4727200060490d80c1e1c942e45fbdc03ee179aaee40ef1de72dffbd"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://theguardian.com",
+    "frame_id": "theguardian.com",
+    "policy_observations": [
+      {
+        "id": "theguardian.com-01",
+        "started_at": "2026-10-24T12:46:06.488887+00:00",
+        "finished_at": "2026-10-24T12:46:07.340854+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "theguardian.com-02",
+        "started_at": "2026-10-24T12:46:07.344302+00:00",
+        "finished_at": "2026-10-24T12:46:08.227761+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2873,
+        "sha256": "3387cd8d393a0c257e687ce63fcf30558ada1eb1fc167bfc51cb216e29005db2"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://unsplash.com",
+    "frame_id": "unsplash.com",
+    "policy_observations": [
+      {
+        "id": "unsplash.com-01",
+        "started_at": "2026-10-24T12:46:23.714145+00:00",
+        "finished_at": "2026-10-24T12:46:25.644460+00:00",
+        "status": 403,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://vimeo.com",
+    "frame_id": "vimeo.com",
+    "policy_observations": [
+      {
+        "id": "vimeo.com-01",
+        "started_at": "2026-10-24T12:46:26.626244+00:00",
+        "finished_at": "2026-10-24T12:46:27.614618+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 22615,
+        "sha256": "021ea0af6b29208b5ad678715c9e6671373ae3a937b8e879a366e5f497f88b10"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://w3.org",
+    "frame_id": "w3.org",
+    "policy_observations": [
+      {
+        "id": "w3.org-01",
+        "started_at": "2026-10-24T12:45:57.031035+00:00",
+        "finished_at": "2026-10-24T12:45:57.827325+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "w3.org-02",
+        "started_at": "2026-10-24T12:45:57.829940+00:00",
+        "finished_at": "2026-10-24T12:45:58.513266+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 3844,
+        "sha256": "444079f3a1dade59d593ff5968013596b910f004fcfb0d33eef897f322f914ab"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://wikimedia.org",
+    "frame_id": "wikimedia.org",
+    "policy_observations": [
+      {
+        "id": "wikimedia.org-01",
+        "started_at": "2026-10-24T12:46:23.215303+00:00",
+        "finished_at": "2026-10-24T12:46:24.167852+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "wikimedia.org-02",
+        "started_at": "2026-10-24T12:46:24.171494+00:00",
+        "finished_at": "2026-10-24T12:46:25.170784+00:00",
+        "status": 404,
+        "complete": true,
+        "bytes": 1874,
+        "sha256": "1f2e52511f1afed16ea642f4ce0b3da6669fee995d9c7f5cd9575789aa27d2ff"
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-original",
+    "origin": "https://wordpress.org",
+    "frame_id": "wordpress.org",
+    "policy_observations": [
+      {
+        "id": "wordpress.org-01",
+        "started_at": "2026-10-24T12:46:20.827013+00:00",
+        "finished_at": "2026-10-24T12:46:23.760494+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 976,
+        "sha256": "65185a701db3ab195bcb2f86657300e13153f758af110ac0ffeeea5dc19ab5dc"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://python.org",
+    "frame_id": "python.org",
+    "policy_observations": [
+      {
+        "id": "python.org-01",
+        "started_at": "2026-10-24T16:15:42.443500+00:00",
+        "finished_at": "2026-10-24T16:15:42.903259+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "python.org-02",
+        "started_at": "2026-10-24T16:15:42.909148+00:00",
+        "finished_at": "2026-10-24T16:15:43.071745+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 537,
+        "sha256": "18cb4cd525df8528491845e76f3af26c29c6795d02ea8133974d3b341a2ddd9f"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.python.org",
+    "frame_id": "python.org",
+    "policy_observations": [
+      {
+        "id": "python.org-04",
+        "started_at": "2026-10-24T16:15:44.662029+00:00",
+        "finished_at": "2026-10-24T16:15:45.248339+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 537,
+        "sha256": "18cb4cd525df8528491845e76f3af26c29c6795d02ea8133974d3b341a2ddd9f"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://mozilla.org",
+    "frame_id": "mozilla.org",
+    "policy_observations": [
+      {
+        "id": "mozilla.org-01",
+        "started_at": "2026-10-24T16:15:42.493072+00:00",
+        "finished_at": "2026-10-24T16:15:42.949207+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 162,
+        "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a"
+      },
+      {
+        "id": "mozilla.org-02",
+        "started_at": "2026-10-24T16:15:42.955184+00:00",
+        "finished_at": "2026-10-24T16:15:44.226524+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 66,
+        "sha256": "cf0fd2842659297b0d6fce407bed86bf424ae6666051b881dbd72e871d687fe3"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.mozilla.org",
+    "frame_id": "mozilla.org",
+    "policy_observations": [
+      {
+        "id": "mozilla.org-04",
+        "started_at": "2026-10-24T16:15:44.968617+00:00",
+        "finished_at": "2026-10-24T16:15:45.209196+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 66,
+        "sha256": "cf0fd2842659297b0d6fce407bed86bf424ae6666051b881dbd72e871d687fe3"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://w3.org",
+    "frame_id": "w3.org",
+    "policy_observations": [
+      {
+        "id": "w3.org-01",
+        "started_at": "2026-10-24T16:15:42.529613+00:00",
+        "finished_at": "2026-10-24T16:15:43.758601+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 167,
+        "sha256": "446a6087825fa73eadb045e5a2e9e2adf7df241b571228187728191d961dda1f"
+      },
+      {
+        "id": "w3.org-02",
+        "started_at": "2026-10-24T16:15:43.764845+00:00",
+        "finished_at": "2026-10-24T16:15:44.354420+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 3844,
+        "sha256": "444079f3a1dade59d593ff5968013596b910f004fcfb0d33eef897f322f914ab"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.w3.org",
+    "frame_id": "w3.org",
+    "policy_observations": [
+      {
+        "id": "w3.org-04",
+        "started_at": "2026-10-24T16:15:44.701553+00:00",
+        "finished_at": "2026-10-24T16:15:45.928107+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 3844,
+        "sha256": "444079f3a1dade59d593ff5968013596b910f004fcfb0d33eef897f322f914ab"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://ietf.org",
+    "frame_id": "ietf.org",
+    "policy_observations": [
+      {
+        "id": "ietf.org-01",
+        "started_at": "2026-10-24T16:15:48.299362+00:00",
+        "finished_at": "2026-10-24T16:15:48.475884+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 167,
+        "sha256": "446a6087825fa73eadb045e5a2e9e2adf7df241b571228187728191d961dda1f"
+      },
+      {
+        "id": "ietf.org-02",
+        "started_at": "2026-10-24T16:15:48.482172+00:00",
+        "finished_at": "2026-10-24T16:15:48.647694+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 51,
+        "sha256": "ab0325f3171f1f1e6e221b92ec6c86909ea782804d5cf35f1802542cd78ef377"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.ietf.org",
+    "frame_id": "ietf.org",
+    "policy_observations": [
+      {
+        "id": "ietf.org-04",
+        "started_at": "2026-10-24T16:15:50.797075+00:00",
+        "finished_at": "2026-10-24T16:15:50.979008+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 51,
+        "sha256": "ab0325f3171f1f1e6e221b92ec6c86909ea782804d5cf35f1802542cd78ef377"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://rfc-editor.org",
+    "frame_id": "rfc-editor.org",
+    "policy_observations": [
+      {
+        "id": "rfc-editor.org-01",
+        "started_at": "2026-10-24T16:15:48.272796+00:00",
+        "finished_at": "2026-10-24T16:15:48.432100+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 167,
+        "sha256": "446a6087825fa73eadb045e5a2e9e2adf7df241b571228187728191d961dda1f"
+      },
+      {
+        "id": "rfc-editor.org-02",
+        "started_at": "2026-10-24T16:15:48.438343+00:00",
+        "finished_at": "2026-10-24T16:15:48.915484+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 135,
+        "sha256": "df052cf390448ea2916ce4d3b5f6e42880cd246ea2bf1d5efce5596b1b2e3827"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.rfc-editor.org",
+    "frame_id": "rfc-editor.org",
+    "policy_observations": [
+      {
+        "id": "rfc-editor.org-04",
+        "started_at": "2026-10-24T16:15:50.434062+00:00",
+        "finished_at": "2026-10-24T16:15:51.256005+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 135,
+        "sha256": "df052cf390448ea2916ce4d3b5f6e42880cd246ea2bf1d5efce5596b1b2e3827"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://github.com",
+    "frame_id": "github.com",
+    "policy_observations": [
+      {
+        "id": "github.com-01",
+        "started_at": "2026-10-24T16:15:50.210168+00:00",
+        "finished_at": "2026-10-24T16:15:50.659110+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 14540,
+        "sha256": "b622e2dd9b60e8540ffd1f4b0974c9dbee73bce606f9660c6344d09357889956"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://gitlab.com",
+    "frame_id": "gitlab.com",
+    "policy_observations": [
+      {
+        "id": "gitlab.com-01",
+        "started_at": "2026-10-24T16:15:53.286209+00:00",
+        "finished_at": "2026-10-24T16:15:53.839114+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 3230,
+        "sha256": "9e1e837e03b726eedb04c30b565e69068ccbb96c4d12c7c090d9affcf54f5eb0"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://about.gitlab.com",
+    "frame_id": "gitlab.com",
+    "policy_observations": [
+      {
+        "id": "gitlab.com-03",
+        "started_at": "2026-10-24T16:15:55.869879+00:00",
+        "finished_at": "2026-10-24T16:15:56.047580+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 1118,
+        "sha256": "28bc4c35b88e3b1307262350011d44f948bfe29b501d0817936d76650fa7239e"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://readthedocs.org",
+    "frame_id": "readthedocs.org",
+    "policy_observations": [
+      {
+        "id": "readthedocs.org-01",
+        "started_at": "2026-10-24T16:15:53.410718+00:00",
+        "finished_at": "2026-10-24T16:15:53.655314+00:00",
+        "status": 307,
+        "complete": true,
+        "bytes": 1107,
+        "sha256": "e8abe4cecb3837d4587bdb80b14aa45b9d8fb5632991b0d580312a5cd7b684fb"
+      },
+      {
+        "id": "readthedocs.org-02",
+        "started_at": "2026-10-24T16:15:53.673484+00:00",
+        "finished_at": "2026-10-24T16:15:54.078562+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 641,
+        "sha256": "e487fb28ff96a142113281b7d722e304561ac6c42048462af2b87941f7ac2abb"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://app.readthedocs.org",
+    "frame_id": "readthedocs.org",
+    "policy_observations": [
+      {
+        "id": "readthedocs.org-04",
+        "started_at": "2026-10-24T16:15:55.621291+00:00",
+        "finished_at": "2026-10-24T16:15:56.499336+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 641,
+        "sha256": "e487fb28ff96a142113281b7d722e304561ac6c42048462af2b87941f7ac2abb"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://about.readthedocs.com",
+    "frame_id": "readthedocs.org",
+    "policy_observations": [
+      {
+        "id": "readthedocs.org-06",
+        "started_at": "2026-10-24T16:15:58.835724+00:00",
+        "finished_at": "2026-10-24T16:15:59.323825+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 671,
+        "sha256": "8b7386564ce7d417fbdc4e87df1dbd554b94bb969207f848499eb79a3c2ddecf"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://pypi.org",
+    "frame_id": "pypi.org",
+    "policy_observations": [
+      {
+        "id": "pypi.org-01",
+        "started_at": "2026-10-24T16:15:58.965375+00:00",
+        "finished_at": "2026-10-24T16:15:59.225705+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 325,
+        "sha256": "fd0059b266de42bdf36a90dabb5dc5dbb91bfdf1580bd950be234b7634b13821"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://kernel.org",
+    "frame_id": "kernel.org",
+    "policy_observations": [
+      {
+        "id": "kernel.org-01",
+        "started_at": "2026-10-24T16:15:59.284979+00:00",
+        "finished_at": "2026-10-24T16:16:00.104249+00:00",
+        "status": 404,
+        "complete": true,
+        "bytes": 146,
+        "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0"
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://reuters.com",
+    "frame_id": "reuters.com",
+    "policy_observations": [
+      {
+        "id": "reuters.com-01",
+        "started_at": "2026-10-24T16:16:01.380888+00:00",
+        "finished_at": "2026-10-24T16:16:02.620693+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "reuters.com-02",
+        "started_at": "2026-10-24T16:16:02.730584+00:00",
+        "finished_at": "2026-10-24T16:16:03.099956+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 4627,
+        "sha256": "a6610234e4c1c34b9ea02a5e3af72dd4d219e2f3cd97ba6b1a7fe37166fa64a7"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://bbc.com",
+    "frame_id": "bbc.com",
+    "policy_observations": [
+      {
+        "id": "bbc.com-01",
+        "started_at": "2026-10-24T16:16:01.707742+00:00",
+        "finished_at": "2026-10-24T16:16:01.869377+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "bbc.com-02",
+        "started_at": "2026-10-24T16:16:01.877975+00:00",
+        "finished_at": "2026-10-24T16:16:02.163959+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 6169,
+        "sha256": "37a8567b049d9a34ca7b7dcb420ed3b8cbd929f1720a1c57c03ad28a1efec0b7"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.bbc.com",
+    "frame_id": "bbc.com",
+    "policy_observations": [
+      {
+        "id": "bbc.com-04",
+        "started_at": "2026-10-24T16:16:04.067234+00:00",
+        "finished_at": "2026-10-24T16:16:04.826403+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 6169,
+        "sha256": "37a8567b049d9a34ca7b7dcb420ed3b8cbd929f1720a1c57c03ad28a1efec0b7"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://nytimes.com",
+    "frame_id": "nytimes.com",
+    "policy_observations": [
+      {
+        "id": "nytimes.com-01",
+        "started_at": "2026-10-24T16:16:02.443841+00:00",
+        "finished_at": "2026-10-24T16:16:02.549877+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "nytimes.com-02",
+        "started_at": "2026-10-24T16:16:02.555282+00:00",
+        "finished_at": "2026-10-24T16:16:02.938245+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 8547,
+        "sha256": "04dee26f145ee77839c65ff45a4e1b887ae06be06b3b91fbc5043dc37277fcea"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.nytimes.com",
+    "frame_id": "nytimes.com",
+    "policy_observations": [
+      {
+        "id": "nytimes.com-04",
+        "started_at": "2026-10-24T16:16:05.010032+00:00",
+        "finished_at": "2026-10-24T16:16:05.810953+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 8547,
+        "sha256": "04dee26f145ee77839c65ff45a4e1b887ae06be06b3b91fbc5043dc37277fcea"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://theguardian.com",
+    "frame_id": "theguardian.com",
+    "policy_observations": [
+      {
+        "id": "theguardian.com-01",
+        "started_at": "2026-10-24T16:16:03.158767+00:00",
+        "finished_at": "2026-10-24T16:16:04.961214+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "theguardian.com-02",
+        "started_at": "2026-10-24T16:16:04.967161+00:00",
+        "finished_at": "2026-10-24T16:16:05.312791+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2873,
+        "sha256": "3387cd8d393a0c257e687ce63fcf30558ada1eb1fc167bfc51cb216e29005db2"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.theguardian.com",
+    "frame_id": "theguardian.com",
+    "policy_observations": [
+      {
+        "id": "theguardian.com-04",
+        "started_at": "2026-10-24T16:16:05.531876+00:00",
+        "finished_at": "2026-10-24T16:16:07.258243+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2873,
+        "sha256": "3387cd8d393a0c257e687ce63fcf30558ada1eb1fc167bfc51cb216e29005db2"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://npr.org",
+    "frame_id": "npr.org",
+    "policy_observations": [
+      {
+        "id": "npr.org-01",
+        "started_at": "2026-10-24T16:16:07.446720+00:00",
+        "finished_at": "2026-10-24T16:16:07.626600+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "npr.org-02",
+        "started_at": "2026-10-24T16:16:07.635629+00:00",
+        "finished_at": "2026-10-24T16:16:09.033399+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 4736,
+        "sha256": "53f9d15a3e089e2df2e24dc31beef07de952703ea14defd9f2e96afea4edc651"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.npr.org",
+    "frame_id": "npr.org",
+    "policy_observations": [
+      {
+        "id": "npr.org-04",
+        "started_at": "2026-10-24T16:16:09.887908+00:00",
+        "finished_at": "2026-10-24T16:16:10.378369+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 4736,
+        "sha256": "53f9d15a3e089e2df2e24dc31beef07de952703ea14defd9f2e96afea4edc651"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://aljazeera.com",
+    "frame_id": "aljazeera.com",
+    "policy_observations": [
+      {
+        "id": "aljazeera.com-01",
+        "started_at": "2026-10-24T16:16:12.710846+00:00",
+        "finished_at": "2026-10-24T16:16:13.561043+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 134,
+        "sha256": "34ccdc351dc93dbf30a8630521968421091e3ed19c31a16e32c2eabb55c6a73a"
+      },
+      {
+        "id": "aljazeera.com-02",
+        "started_at": "2026-10-24T16:16:19.614759+00:00",
+        "finished_at": "2026-10-24T16:16:19.858471+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 1834,
+        "sha256": "acc9277095a2c055bd1c8bdb9dd2dc3256b884456112557b6c3e2c68eaf44540"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.aljazeera.com",
+    "frame_id": "aljazeera.com",
+    "policy_observations": [
+      {
+        "id": "aljazeera.com-04",
+        "started_at": "2026-10-24T16:16:21.671040+00:00",
+        "finished_at": "2026-10-24T16:16:21.922593+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 1834,
+        "sha256": "acc9277095a2c055bd1c8bdb9dd2dc3256b884456112557b6c3e2c68eaf44540"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://apnews.com",
+    "frame_id": "apnews.com",
+    "policy_observations": [
+      {
+        "id": "apnews.com-01",
+        "started_at": "2026-10-24T16:16:15.993625+00:00",
+        "finished_at": "2026-10-24T16:16:20.057338+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 1378,
+        "sha256": "cfc5a777ebf2a44330f6a07e6a16e41ab94e0d1c05a732012f08cf6f86451d6d"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://cnn.com",
+    "frame_id": "cnn.com",
+    "policy_observations": [
+      {
+        "id": "cnn.com-01",
+        "started_at": "2026-10-24T16:16:20.528021+00:00",
+        "finished_at": "2026-10-24T16:16:20.697434+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "cnn.com-02",
+        "started_at": "2026-10-24T16:16:20.742888+00:00",
+        "finished_at": "2026-10-24T16:16:21.350881+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 3704,
+        "sha256": "b6cf25ecc82c7881ee486c77f58af3c085f7aa7169e962c14d0cbaec2580bd85"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.cnn.com",
+    "frame_id": "cnn.com",
+    "policy_observations": [
+      {
+        "id": "cnn.com-04",
+        "started_at": "2026-10-24T16:16:22.664423+00:00",
+        "finished_at": "2026-10-24T16:16:23.441489+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 3704,
+        "sha256": "b6cf25ecc82c7881ee486c77f58af3c085f7aa7169e962c14d0cbaec2580bd85"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://dw.com",
+    "frame_id": "dw.com",
+    "policy_observations": [
+      {
+        "id": "dw.com-01",
+        "started_at": "2026-10-24T16:16:24.626954+00:00",
+        "finished_at": "2026-10-24T16:16:26.510524+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "dw.com-02",
+        "started_at": "2026-10-24T16:16:26.518006+00:00",
+        "finished_at": "2026-10-24T16:16:26.925583+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2874,
+        "sha256": "f7daa7ad2ba66d113657a45c8ef5269c60701e204bee0c0560f196b3b985c98c"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.dw.com",
+    "frame_id": "dw.com",
+    "policy_observations": [
+      {
+        "id": "dw.com-04",
+        "started_at": "2026-10-24T16:16:28.830900+00:00",
+        "finished_at": "2026-10-24T16:16:29.205250+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2874,
+        "sha256": "f7daa7ad2ba66d113657a45c8ef5269c60701e204bee0c0560f196b3b985c98c"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://france24.com",
+    "frame_id": "france24.com",
+    "policy_observations": [
+      {
+        "id": "france24.com-01",
+        "started_at": "2026-10-24T16:16:25.861842+00:00",
+        "finished_at": "2026-10-24T16:16:26.406563+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 169,
+        "sha256": "ab0b5865418c3dab41c1ca6419ad844ebda0066db2f5cb40d77c4daca71b0e48"
+      },
+      {
+        "id": "france24.com-02",
+        "started_at": "2026-10-24T16:16:26.470542+00:00",
+        "finished_at": "2026-10-24T16:16:27.135328+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 12929,
+        "sha256": "e9c6fffa8dd78b8d26225f1a6631e52b301b9b90bd415c91ace82c640b47dd2f"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.france24.com",
+    "frame_id": "france24.com",
+    "policy_observations": [
+      {
+        "id": "france24.com-04",
+        "started_at": "2026-10-24T16:16:28.189512+00:00",
+        "finished_at": "2026-10-24T16:16:29.217932+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 12929,
+        "sha256": "e9c6fffa8dd78b8d26225f1a6631e52b301b9b90bd415c91ace82c640b47dd2f"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://mit.edu",
+    "frame_id": "mit.edu",
+    "policy_observations": [
+      {
+        "id": "mit.edu-01",
+        "started_at": "2026-10-24T16:16:31.046674+00:00",
+        "finished_at": "2026-10-24T16:16:31.327721+00:00",
+        "status": 302,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "mit.edu-02",
+        "started_at": "2026-10-24T16:16:31.334425+00:00",
+        "finished_at": "2026-10-24T16:16:32.149066+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 199,
+        "sha256": "bad4e8ead1b0414e6d9f15a570ae195b73c69f2fd02e3e2516e2991289675a47"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://web.mit.edu",
+    "frame_id": "mit.edu",
+    "policy_observations": [
+      {
+        "id": "mit.edu-04",
+        "started_at": "2026-10-24T16:16:33.253860+00:00",
+        "finished_at": "2026-10-24T16:16:33.488408+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 199,
+        "sha256": "bad4e8ead1b0414e6d9f15a570ae195b73c69f2fd02e3e2516e2991289675a47"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://stanford.edu",
+    "frame_id": "stanford.edu",
+    "policy_observations": [
+      {
+        "id": "stanford.edu-01",
+        "started_at": "2026-10-24T16:16:34.798042+00:00",
+        "finished_at": "2026-10-24T16:16:35.765228+00:00",
+        "status": 308,
+        "complete": true,
+        "bytes": 245,
+        "sha256": "c60a9a20688509aff5f7c43505e973d5d6f22ff60f78998f6577e2d8ecbea7ea"
+      },
+      {
+        "id": "stanford.edu-02",
+        "started_at": "2026-10-24T16:16:36.051650+00:00",
+        "finished_at": "2026-10-24T16:16:36.458639+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 197,
+        "sha256": "aadf777d4727200060490d80c1e1c942e45fbdc03ee179aaee40ef1de72dffbd"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.stanford.edu",
+    "frame_id": "stanford.edu",
+    "policy_observations": [
+      {
+        "id": "stanford.edu-04",
+        "started_at": "2026-10-24T16:16:42.348277+00:00",
+        "finished_at": "2026-10-24T16:16:42.799690+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 197,
+        "sha256": "aadf777d4727200060490d80c1e1c942e45fbdc03ee179aaee40ef1de72dffbd"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://ox.ac.uk",
+    "frame_id": "ox.ac.uk",
+    "policy_observations": [
+      {
+        "id": "ox.ac.uk-01",
+        "started_at": "2026-10-24T16:16:35.666397+00:00",
+        "finished_at": "2026-10-24T16:16:36.288803+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 162,
+        "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a"
+      },
+      {
+        "id": "ox.ac.uk-02",
+        "started_at": "2026-10-24T16:16:36.664134+00:00",
+        "finished_at": "2026-10-24T16:16:36.838892+00:00",
+        "status": 403,
+        "complete": true,
+        "bytes": 5593,
+        "sha256": "588df765e5f84fa6f80e269e75a4b4b120b45d2dc36f2151d80410d0ad72fa61"
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://cam.ac.uk",
+    "frame_id": "cam.ac.uk",
+    "policy_observations": [
+      {
+        "id": "cam.ac.uk-01",
+        "started_at": "2026-10-24T16:16:37.074419+00:00",
+        "finished_at": "2026-10-24T16:16:37.348742+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "cam.ac.uk-02",
+        "started_at": "2026-10-24T16:16:37.583809+00:00",
+        "finished_at": "2026-10-24T16:16:38.352460+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2027,
+        "sha256": "773fb8d35bb9a39d35335ee6db8dc5c912d2aacbfb823152d9c61cd647dd902d"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.cam.ac.uk",
+    "frame_id": "cam.ac.uk",
+    "policy_observations": [
+      {
+        "id": "cam.ac.uk-04",
+        "started_at": "2026-10-24T16:16:39.780214+00:00",
+        "finished_at": "2026-10-24T16:16:40.642289+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2027,
+        "sha256": "773fb8d35bb9a39d35335ee6db8dc5c912d2aacbfb823152d9c61cd647dd902d"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://harvard.edu",
+    "frame_id": "harvard.edu",
+    "policy_observations": [
+      {
+        "id": "harvard.edu-01",
+        "started_at": "2026-10-24T16:16:40.305645+00:00",
+        "finished_at": "2026-10-24T16:16:40.869947+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "harvard.edu-02",
+        "started_at": "2026-10-24T16:16:40.920022+00:00",
+        "finished_at": "2026-10-24T16:16:41.106994+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 748,
+        "sha256": "14353df5d44dabd47535f2f91e1fbfdf3e0cc8de10bfe8f5d79e11b1d9cc2474"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.harvard.edu",
+    "frame_id": "harvard.edu",
+    "policy_observations": [
+      {
+        "id": "harvard.edu-04",
+        "started_at": "2026-10-24T16:16:42.469220+00:00",
+        "finished_at": "2026-10-24T16:16:43.075311+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 748,
+        "sha256": "14353df5d44dabd47535f2f91e1fbfdf3e0cc8de10bfe8f5d79e11b1d9cc2474"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://nasa.gov",
+    "frame_id": "nasa.gov",
+    "policy_observations": [
+      {
+        "id": "nasa.gov-01",
+        "started_at": "2026-10-24T16:16:42.745323+00:00",
+        "finished_at": "2026-10-24T16:16:43.291094+00:00",
+        "status": 302,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "nasa.gov-02",
+        "started_at": "2026-10-24T16:16:43.341717+00:00",
+        "finished_at": "2026-10-24T16:16:43.513078+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 69,
+        "sha256": "44d72c5ad1a94bb45f25caaba917c39b39b383af3a121b59a5a7e46fbe3ccb05"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.nasa.gov",
+    "frame_id": "nasa.gov",
+    "policy_observations": [
+      {
+        "id": "nasa.gov-04",
+        "started_at": "2026-10-24T16:16:44.961332+00:00",
+        "finished_at": "2026-10-24T16:16:45.521682+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 69,
+        "sha256": "44d72c5ad1a94bb45f25caaba917c39b39b383af3a121b59a5a7e46fbe3ccb05"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://noaa.gov",
+    "frame_id": "noaa.gov",
+    "policy_observations": [
+      {
+        "id": "noaa.gov-01",
+        "started_at": "2026-10-24T16:16:45.638882+00:00",
+        "finished_at": "2026-10-24T16:16:46.824984+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 239,
+        "sha256": "e2adecf9885f173e7f198bcb21ed74d073b299a736b9c7170a4521208ede5886"
+      },
+      {
+        "id": "noaa.gov-02",
+        "started_at": "2026-10-24T16:16:47.205118+00:00",
+        "finished_at": "2026-10-24T16:16:48.291786+00:00",
+        "status": 403,
+        "complete": true,
+        "bytes": 919,
+        "sha256": "e4ffa4133abbca45170bb49279243c5a38bac6afaf468031e08a99eab6e44b7a"
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://loc.gov",
+    "frame_id": "loc.gov",
+    "policy_observations": [
+      {
+        "id": "loc.gov-01",
+        "started_at": "2026-10-24T16:16:48.004885+00:00",
+        "finished_at": "2026-10-24T16:16:48.215073+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "loc.gov-02",
+        "started_at": "2026-10-24T16:16:48.252774+00:00",
+        "finished_at": "2026-10-24T16:16:48.422120+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 482,
+        "sha256": "994f1660f526307cafb387d72d060c4691731bc3dea614961dc3e0cc2a5c9121"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://si.edu",
+    "frame_id": "si.edu",
+    "policy_observations": [
+      {
+        "id": "si.edu-01",
+        "started_at": "2026-10-24T16:16:48.496502+00:00",
+        "finished_at": "2026-10-24T16:16:49.422434+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "si.edu-02",
+        "started_at": "2026-10-24T16:16:49.503812+00:00",
+        "finished_at": "2026-10-24T16:16:50.580745+00:00",
+        "status": 500,
+        "complete": true,
+        "bytes": 531,
+        "sha256": "2966049992c85a422d1c7340350d83202eddc3c6db87921ffaea0c41014cf1c4"
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://europa.eu",
+    "frame_id": "europa.eu",
+    "policy_observations": [
+      {
+        "id": "europa.eu-01",
+        "started_at": "2026-10-24T16:16:48.432851+00:00",
+        "finished_at": "2026-10-24T16:16:48.807055+00:00",
+        "status": null,
+        "complete": false,
+        "bytes": 0,
+        "sha256": null
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://stackoverflow.com",
+    "frame_id": "stackoverflow.com",
+    "policy_observations": [
+      {
+        "id": "stackoverflow.com-01",
+        "started_at": "2026-10-24T16:16:48.812950+00:00",
+        "finished_at": "2026-10-24T16:16:48.989260+00:00",
+        "status": 403,
+        "complete": true,
+        "bytes": 5576,
+        "sha256": "5a2bc313e58aafffaa86af8b1f07936dcf676af87e9c42cbb5cc4278bdf52681"
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://reddit.com",
+    "frame_id": "reddit.com",
+    "policy_observations": [
+      {
+        "id": "reddit.com-01",
+        "started_at": "2026-10-24T16:16:48.861449+00:00",
+        "finished_at": "2026-10-24T16:16:50.265776+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "reddit.com-02",
+        "started_at": "2026-10-24T16:16:50.272510+00:00",
+        "finished_at": "2026-10-24T16:16:50.432603+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 538,
+        "sha256": "41aea42110242175c7b4247f222fa95ac6caee62044af686b684785832781857"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://wordpress.org",
+    "frame_id": "wordpress.org",
+    "policy_observations": [
+      {
+        "id": "wordpress.org-01",
+        "started_at": "2026-10-24T16:16:49.045679+00:00",
+        "finished_at": "2026-10-24T16:16:50.260932+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 976,
+        "sha256": "65185a701db3ab195bcb2f86657300e13153f758af110ac0ffeeea5dc19ab5dc"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://medium.com",
+    "frame_id": "medium.com",
+    "policy_observations": [
+      {
+        "id": "medium.com-01",
+        "started_at": "2026-10-24T16:16:50.442112+00:00",
+        "finished_at": "2026-10-24T16:16:50.639423+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 884,
+        "sha256": "fe87c9fc79edeba118b4f5184b2472913f4057172783cf4bd4dae7c997c16e74"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://archive.org",
+    "frame_id": "archive.org",
+    "policy_observations": [
+      {
+        "id": "archive.org-01",
+        "started_at": "2026-10-24T16:16:50.602290+00:00",
+        "finished_at": "2026-10-24T16:16:51.365658+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 238,
+        "sha256": "83e00f46c71e9fa872694af73fa9c15a615b9052b2f10820a3d146bc506c6161"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://wikimedia.org",
+    "frame_id": "wikimedia.org",
+    "policy_observations": [
+      {
+        "id": "wikimedia.org-01",
+        "started_at": "2026-10-24T16:16:52.692739+00:00",
+        "finished_at": "2026-10-24T16:16:52.899113+00:00",
+        "status": 301,
+        "complete": true,
+        "bytes": 284,
+        "sha256": "4c3a6ab31b432db4a1742bfd3d35b955ab8a48f4143e219c2efc6ba555ca8732"
+      },
+      {
+        "id": "wikimedia.org-02",
+        "started_at": "2026-10-24T16:16:52.952516+00:00",
+        "finished_at": "2026-10-24T16:16:53.434410+00:00",
+        "status": 404,
+        "complete": true,
+        "bytes": 1874,
+        "sha256": "1f2e52511f1afed16ea642f4ce0b3da6669fee995d9c7f5cd9575789aa27d2ff"
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://www.wikimedia.org",
+    "frame_id": "wikimedia.org",
+    "policy_observations": [
+      {
+        "id": "wikimedia.org-04",
+        "started_at": "2026-10-24T16:16:54.901085+00:00",
+        "finished_at": "2026-10-24T16:16:55.568349+00:00",
+        "status": 404,
+        "complete": true,
+        "bytes": 1874,
+        "sha256": "1f2e52511f1afed16ea642f4ce0b3da6669fee995d9c7f5cd9575789aa27d2ff"
+      }
+    ],
+    "a": null,
+    "c": null,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://unsplash.com",
+    "frame_id": "unsplash.com",
+    "policy_observations": [
+      {
+        "id": "unsplash.com-01",
+        "started_at": "2026-10-24T16:16:53.453916+00:00",
+        "finished_at": "2026-10-24T16:16:53.967008+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 8472,
+        "sha256": "25bb1899e23f96b9e7629adde0bfea9521cc181fe094cefe0e0570be212cda37"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://flickr.com",
+    "frame_id": "flickr.com",
+    "policy_observations": [
+      {
+        "id": "flickr.com-01",
+        "started_at": "2026-10-24T16:16:54.337068+00:00",
+        "finished_at": "2026-10-24T16:16:54.832705+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2210,
+        "sha256": "93b2b4f0def4c7f2ba6075d6197551381b20997ec9812d1de87e9a18b9b1a068"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://soundcloud.com",
+    "frame_id": "soundcloud.com",
+    "policy_observations": [
+      {
+        "id": "soundcloud.com-01",
+        "started_at": "2026-10-24T16:16:54.845478+00:00",
+        "finished_at": "2026-10-24T16:16:55.211079+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 1557,
+        "sha256": "5b1dabbd7efb0756df654e23cb2ab1b0e09f5cdb77e8688c978946d0908e492f"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "A-followup",
+    "origin": "https://vimeo.com",
+    "frame_id": "vimeo.com",
+    "policy_observations": [
+      {
+        "id": "vimeo.com-01",
+        "started_at": "2026-10-24T16:16:57.391268+00:00",
+        "finished_at": "2026-10-24T16:16:57.820832+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 22615,
+        "sha256": "021ea0af6b29208b5ad678715c9e6671373ae3a937b8e879a366e5f497f88b10"
+      }
+    ],
+    "a": false,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-study",
+    "origin": "https://f95zone.to",
+    "frame_id": "candidate-01",
+    "policy_observations": [
+      {
+        "id": "candidate-01-01",
+        "started_at": "2026-10-24T16:18:08.780409+00:00",
+        "finished_at": "2026-10-24T16:18:09.036339+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 1833,
+        "sha256": "c70b6779d1bd5759f1ac3e6e1b76a5f659a400aa7a9ae9ab36f97c5ad28b19c4"
+      }
+    ],
+    "a": true,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-study",
+    "origin": "https://www.vinted.fr",
+    "frame_id": "candidate-02",
+    "policy_observations": [
+      {
+        "id": "candidate-02-01",
+        "started_at": "2026-10-24T16:18:08.779410+00:00",
+        "finished_at": "2026-10-24T16:18:09.307721+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 3281,
+        "sha256": "38919c3ca191cc13dac3dfe1d67ff77c54248d2b29c16761b1f4b5da313fa45b"
+      }
+    ],
+    "a": true,
+    "c": true,
+    "pairs": 4,
+    "excluded": 2,
+    "unresolved": 2,
+    "supported": 0
+  },
+  {
+    "episode": "B-study",
+    "origin": "https://wppoland.com",
+    "frame_id": "candidate-03",
+    "policy_observations": [
+      {
+        "id": "candidate-03-01",
+        "started_at": "2026-10-24T16:18:08.779167+00:00",
+        "finished_at": "2026-10-24T16:18:10.474006+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 6252,
+        "sha256": "2eaba9934616c37542ebc02e1334fb0daf5af699a4084122feb5b9f4ff9afb2e"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-study",
+    "origin": "https://www.ithembacommunity.org",
+    "frame_id": "candidate-04",
+    "policy_observations": [
+      {
+        "id": "candidate-04-01",
+        "started_at": "2026-10-24T16:18:12.056733+00:00",
+        "finished_at": "2026-10-24T16:18:12.549993+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2808,
+        "sha256": "b067cffc54deee1910a087bf63c72151f3b5de8967f417560854a1effb66aa6b"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-study",
+    "origin": "https://linkinseconds.com",
+    "frame_id": "candidate-05",
+    "policy_observations": [
+      {
+        "id": "candidate-05-01",
+        "started_at": "2026-10-24T16:18:12.835923+00:00",
+        "finished_at": "2026-10-24T16:18:13.105060+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 278,
+        "sha256": "81f8c2270819256ded106b3b134abab63a0d536f865f84506ae0f390de1121af"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-study",
+    "origin": "https://echowi.ai",
+    "frame_id": "candidate-06",
+    "policy_observations": [
+      {
+        "id": "candidate-06-01",
+        "started_at": "2026-10-24T16:18:14.110970+00:00",
+        "finished_at": "2026-10-24T16:18:14.410367+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2751,
+        "sha256": "b352095e6956b02cc7d73aa11e13bb9bc0f74fe66df8295958a6bbb6655ce624"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-study",
+    "origin": "https://contentsignals.org",
+    "frame_id": "candidate-09",
+    "policy_observations": [
+      {
+        "id": "candidate-09-01",
+        "started_at": "2026-10-24T16:18:14.723874+00:00",
+        "finished_at": "2026-10-24T16:18:15.233749+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 805,
+        "sha256": "f86e78ed6f94bc59d001ae47625e25192edbc70a2e81adcd1d9dce86f6f3b6f0"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-study",
+    "origin": "https://specification.website",
+    "frame_id": "candidate-10",
+    "policy_observations": [
+      {
+        "id": "candidate-10-01",
+        "started_at": "2026-10-24T16:18:17.092059+00:00",
+        "finished_at": "2026-10-24T16:18:17.804160+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 1012,
+        "sha256": "b73736b6d2308011101dbb09e914a5970bf11378fd0e162953f160c3bca8e71a"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-study",
+    "origin": "https://agentscan.devmahmoud.me",
+    "frame_id": "candidate-11",
+    "policy_observations": [
+      {
+        "id": "candidate-11-01",
+        "started_at": "2026-10-24T16:18:19.736833+00:00",
+        "finished_at": "2026-10-24T16:18:19.959541+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 355,
+        "sha256": "e817b6124534f8951da744247b28af9b5e4301d0a538c96e15a91775475da997"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-study",
+    "origin": "https://linktr.ee",
+    "frame_id": "candidate-24",
+    "policy_observations": [
+      {
+        "id": "candidate-24-01",
+        "started_at": "2026-10-24T16:18:19.783848+00:00",
+        "finished_at": "2026-10-24T16:18:20.309038+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 11124,
+        "sha256": "695c772757aa6b889a809a9a3b9e117a3d8f284dc8afd2178afcc4e7f5ae41c4"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-study",
+    "origin": "https://mydramalist.com",
+    "frame_id": "candidate-25",
+    "policy_observations": [
+      {
+        "id": "candidate-25-01",
+        "started_at": "2026-10-24T16:18:20.346472+00:00",
+        "finished_at": "2026-10-24T16:18:21.484724+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2920,
+        "sha256": "704552e9803e42bbae1693eede78b04e1818eb19d7854738d7ca8bfaa927738e"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-study",
+    "origin": "https://www.corriere.it",
+    "frame_id": "candidate-27",
+    "policy_observations": [
+      {
+        "id": "candidate-27-01",
+        "started_at": "2026-10-24T16:18:20.880249+00:00",
+        "finished_at": "2026-10-24T16:18:22.389008+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 10124,
+        "sha256": "51b3146315baf7dde0d32ca6b2806b9ee320a6198b66436929daa955562c27b2"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-discovery",
+    "origin": "https://f95zone.to",
+    "frame_id": "candidate-01",
+    "policy_observations": [
+      {
+        "id": "candidate-01-01",
+        "started_at": "2026-10-24T16:15:41.158729+00:00",
+        "finished_at": "2026-10-24T16:15:42.153025+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 1833,
+        "sha256": "c70b6779d1bd5759f1ac3e6e1b76a5f659a400aa7a9ae9ab36f97c5ad28b19c4"
+      }
+    ],
+    "a": true,
+    "c": false,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-discovery",
+    "origin": "https://www.vinted.fr",
+    "frame_id": "candidate-02",
+    "policy_observations": [
+      {
+        "id": "candidate-02-01",
+        "started_at": "2026-10-24T16:15:41.357428+00:00",
+        "finished_at": "2026-10-24T16:15:41.957843+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 3281,
+        "sha256": "38919c3ca191cc13dac3dfe1d67ff77c54248d2b29c16761b1f4b5da313fa45b"
+      }
+    ],
+    "a": true,
+    "c": true,
+    "pairs": 4,
+    "excluded": 2,
+    "unresolved": 2,
+    "supported": 0
+  },
+  {
+    "episode": "B-discovery",
+    "origin": "https://wppoland.com",
+    "frame_id": "candidate-03",
+    "policy_observations": [
+      {
+        "id": "candidate-03-01",
+        "started_at": "2026-10-24T16:15:41.213263+00:00",
+        "finished_at": "2026-10-24T16:15:41.715475+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 6252,
+        "sha256": "2eaba9934616c37542ebc02e1334fb0daf5af699a4084122feb5b9f4ff9afb2e"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-discovery",
+    "origin": "https://www.ithembacommunity.org",
+    "frame_id": "candidate-04",
+    "policy_observations": [
+      {
+        "id": "candidate-04-01",
+        "started_at": "2026-10-24T16:15:43.808911+00:00",
+        "finished_at": "2026-10-24T16:15:44.763000+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2808,
+        "sha256": "b067cffc54deee1910a087bf63c72151f3b5de8967f417560854a1effb66aa6b"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-discovery",
+    "origin": "https://linkinseconds.com",
+    "frame_id": "candidate-05",
+    "policy_observations": [
+      {
+        "id": "candidate-05-01",
+        "started_at": "2026-10-24T16:15:42.046983+00:00",
+        "finished_at": "2026-10-24T16:15:42.688736+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 278,
+        "sha256": "81f8c2270819256ded106b3b134abab63a0d536f865f84506ae0f390de1121af"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-discovery",
+    "origin": "https://echowi.ai",
+    "frame_id": "candidate-06",
+    "policy_observations": [
+      {
+        "id": "candidate-06-01",
+        "started_at": "2026-10-24T16:15:42.236272+00:00",
+        "finished_at": "2026-10-24T16:15:43.664350+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2751,
+        "sha256": "b352095e6956b02cc7d73aa11e13bb9bc0f74fe66df8295958a6bbb6655ce624"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-discovery",
+    "origin": "https://contentsignals.org",
+    "frame_id": "candidate-09",
+    "policy_observations": [
+      {
+        "id": "candidate-09-01",
+        "started_at": "2026-10-24T16:15:43.788264+00:00",
+        "finished_at": "2026-10-24T16:15:44.322229+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 805,
+        "sha256": "f86e78ed6f94bc59d001ae47625e25192edbc70a2e81adcd1d9dce86f6f3b6f0"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-discovery",
+    "origin": "https://specification.website",
+    "frame_id": "candidate-10",
+    "policy_observations": [
+      {
+        "id": "candidate-10-01",
+        "started_at": "2026-10-24T16:15:44.402956+00:00",
+        "finished_at": "2026-10-24T16:15:45.078062+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 1012,
+        "sha256": "b73736b6d2308011101dbb09e914a5970bf11378fd0e162953f160c3bca8e71a"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-discovery",
+    "origin": "https://agentscan.devmahmoud.me",
+    "frame_id": "candidate-11",
+    "policy_observations": [
+      {
+        "id": "candidate-11-01",
+        "started_at": "2026-10-24T16:15:44.529920+00:00",
+        "finished_at": "2026-10-24T16:15:45.204651+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 355,
+        "sha256": "e817b6124534f8951da744247b28af9b5e4301d0a538c96e15a91775475da997"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-discovery",
+    "origin": "https://linktr.ee",
+    "frame_id": "candidate-24",
+    "policy_observations": [
+      {
+        "id": "candidate-24-01",
+        "started_at": "2026-10-24T16:15:50.867136+00:00",
+        "finished_at": "2026-10-24T16:15:51.245687+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 11124,
+        "sha256": "695c772757aa6b889a809a9a3b9e117a3d8f284dc8afd2178afcc4e7f5ae41c4"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-discovery",
+    "origin": "https://mydramalist.com",
+    "frame_id": "candidate-25",
+    "policy_observations": [
+      {
+        "id": "candidate-25-01",
+        "started_at": "2026-10-24T16:15:51.138859+00:00",
+        "finished_at": "2026-10-24T16:15:52.322055+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 2920,
+        "sha256": "704552e9803e42bbae1693eede78b04e1818eb19d7854738d7ca8bfaa927738e"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  },
+  {
+    "episode": "B-discovery",
+    "origin": "https://www.corriere.it",
+    "frame_id": "candidate-27",
+    "policy_observations": [
+      {
+        "id": "candidate-27-01",
+        "started_at": "2026-10-24T16:15:52.029486+00:00",
+        "finished_at": "2026-10-24T16:15:52.879830+00:00",
+        "status": 200,
+        "complete": true,
+        "bytes": 10124,
+        "sha256": "51b3146315baf7dde0d32ca6b2806b9ee320a6198b66436929daa955562c27b2"
+      }
+    ],
+    "a": false,
+    "c": true,
+    "pairs": 0,
+    "excluded": 0,
+    "unresolved": 0,
+    "supported": 0
+  }
+]

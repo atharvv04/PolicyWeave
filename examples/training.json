@@ -1,0 +1,12 @@
+{
+  "robots": "User-agent: *\nContent-Signal: ai-train=no\n",
+  "http": "Content-Usage: train-ai=y",
+  "path": "/a",
+  "actor": "UseBot",
+  "representation": "rep-a",
+  "operation": "training",
+  "facts": {
+    "generative_model": true, "modifies_parameters": true,
+    "exclusively_non_generative": false, "primary_search": false
+  }
+}

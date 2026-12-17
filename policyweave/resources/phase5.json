@@ -1,0 +1,3036 @@
+[
+  {
+    "id": "training-00",
+    "family": "training",
+    "facts": {
+      "exclusively_non_generative": null,
+      "modifies_parameters": null
+    },
+    "possible_labels": [
+      "apparent_conflict",
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": false,
+    "rationale": "Both definitions cover parameter modification for non-search generative training; exclusively non-generative tasks or no parameter modification fail the V08 witness.",
+    "source": "V08 sections 2,4.1,4.3; C ai-train",
+    "title": "Training",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": null,
+      "exclusively_non_generative": null,
+      "primary_search": false
+    },
+    "domain": {
+      "exclusively_non_generative": [
+        false,
+        true
+      ],
+      "modifies_parameters": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict",
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "training-01",
+    "family": "training",
+    "facts": {
+      "exclusively_non_generative": null,
+      "modifies_parameters": false
+    },
+    "possible_labels": [
+      "apparent_conflict"
+    ],
+    "complete": false,
+    "rationale": "Both definitions cover parameter modification for non-search generative training; exclusively non-generative tasks or no parameter modification fail the V08 witness.",
+    "source": "V08 sections 2,4.1,4.3; C ai-train",
+    "title": "Training",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": false,
+      "exclusively_non_generative": null,
+      "primary_search": false
+    },
+    "domain": {
+      "exclusively_non_generative": [
+        false,
+        true
+      ],
+      "modifies_parameters": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "training-02",
+    "family": "training",
+    "facts": {
+      "exclusively_non_generative": null,
+      "modifies_parameters": true
+    },
+    "possible_labels": [
+      "apparent_conflict",
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": false,
+    "rationale": "Both definitions cover parameter modification for non-search generative training; exclusively non-generative tasks or no parameter modification fail the V08 witness.",
+    "source": "V08 sections 2,4.1,4.3; C ai-train",
+    "title": "Training",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": null,
+      "primary_search": false
+    },
+    "domain": {
+      "exclusively_non_generative": [
+        false,
+        true
+      ],
+      "modifies_parameters": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict",
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "training-03",
+    "family": "training",
+    "facts": {
+      "exclusively_non_generative": false,
+      "modifies_parameters": null
+    },
+    "possible_labels": [
+      "apparent_conflict",
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": false,
+    "rationale": "Both definitions cover parameter modification for non-search generative training; exclusively non-generative tasks or no parameter modification fail the V08 witness.",
+    "source": "V08 sections 2,4.1,4.3; C ai-train",
+    "title": "Training",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": null,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "exclusively_non_generative": [
+        false,
+        true
+      ],
+      "modifies_parameters": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict",
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "training-04",
+    "family": "training",
+    "facts": {
+      "exclusively_non_generative": false,
+      "modifies_parameters": false
+    },
+    "possible_labels": [
+      "apparent_conflict"
+    ],
+    "complete": true,
+    "rationale": "Both definitions cover parameter modification for non-search generative training; exclusively non-generative tasks or no parameter modification fail the V08 witness.",
+    "source": "V08 sections 2,4.1,4.3; C ai-train",
+    "title": "Training",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": false,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "exclusively_non_generative": [
+        false,
+        true
+      ],
+      "modifies_parameters": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "training-05",
+    "family": "training",
+    "facts": {
+      "exclusively_non_generative": false,
+      "modifies_parameters": true
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": true,
+    "rationale": "Both definitions cover parameter modification for non-search generative training; exclusively non-generative tasks or no parameter modification fail the V08 witness.",
+    "source": "V08 sections 2,4.1,4.3; C ai-train",
+    "title": "Training",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "exclusively_non_generative": [
+        false,
+        true
+      ],
+      "modifies_parameters": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "training-06",
+    "family": "training",
+    "facts": {
+      "exclusively_non_generative": true,
+      "modifies_parameters": null
+    },
+    "possible_labels": [
+      "apparent_conflict"
+    ],
+    "complete": false,
+    "rationale": "Both definitions cover parameter modification for non-search generative training; exclusively non-generative tasks or no parameter modification fail the V08 witness.",
+    "source": "V08 sections 2,4.1,4.3; C ai-train",
+    "title": "Training",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": null,
+      "exclusively_non_generative": true,
+      "primary_search": false
+    },
+    "domain": {
+      "exclusively_non_generative": [
+        false,
+        true
+      ],
+      "modifies_parameters": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "training-07",
+    "family": "training",
+    "facts": {
+      "exclusively_non_generative": true,
+      "modifies_parameters": false
+    },
+    "possible_labels": [
+      "apparent_conflict"
+    ],
+    "complete": true,
+    "rationale": "Both definitions cover parameter modification for non-search generative training; exclusively non-generative tasks or no parameter modification fail the V08 witness.",
+    "source": "V08 sections 2,4.1,4.3; C ai-train",
+    "title": "Training",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": false,
+      "exclusively_non_generative": true,
+      "primary_search": false
+    },
+    "domain": {
+      "exclusively_non_generative": [
+        false,
+        true
+      ],
+      "modifies_parameters": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "training-08",
+    "family": "training",
+    "facts": {
+      "exclusively_non_generative": true,
+      "modifies_parameters": true
+    },
+    "possible_labels": [
+      "apparent_conflict"
+    ],
+    "complete": true,
+    "rationale": "Both definitions cover parameter modification for non-search generative training; exclusively non-generative tasks or no parameter modification fail the V08 witness.",
+    "source": "V08 sections 2,4.1,4.3; C ai-train",
+    "title": "Training",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": true,
+      "primary_search": false
+    },
+    "domain": {
+      "exclusively_non_generative": [
+        false,
+        true
+      ],
+      "modifies_parameters": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "direct_input-00",
+    "family": "direct_input",
+    "facts": {
+      "direct_user_input": null
+    },
+    "possible_labels": [
+      "apparent_conflict",
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": false,
+    "rationale": "Service-retrieved generative input is shared; user-provided assets are explicitly excluded from ai-use.",
+    "source": "V08 section 4.2; C ai-input",
+    "title": "Direct input",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "inference",
+      "generative_model": true,
+      "modifies_parameters": false,
+      "direct_user_input": null,
+      "primary_search": false
+    },
+    "domain": {
+      "direct_user_input": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-input=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict",
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "direct_input-01",
+    "family": "direct_input",
+    "facts": {
+      "direct_user_input": false
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": true,
+    "rationale": "Service-retrieved generative input is shared; user-provided assets are explicitly excluded from ai-use.",
+    "source": "V08 section 4.2; C ai-input",
+    "title": "Direct input",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "inference",
+      "generative_model": true,
+      "modifies_parameters": false,
+      "direct_user_input": false,
+      "primary_search": false
+    },
+    "domain": {
+      "direct_user_input": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-input=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "direct_input-02",
+    "family": "direct_input",
+    "facts": {
+      "direct_user_input": true
+    },
+    "possible_labels": [
+      "apparent_conflict"
+    ],
+    "complete": true,
+    "rationale": "Service-retrieved generative input is shared; user-provided assets are explicitly excluded from ai-use.",
+    "source": "V08 section 4.2; C ai-input",
+    "title": "Direct input",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "inference",
+      "generative_model": true,
+      "modifies_parameters": false,
+      "direct_user_input": true,
+      "primary_search": false
+    },
+    "domain": {
+      "direct_user_input": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-input=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search-00",
+    "family": "search",
+    "facts": {
+      "links_to_source": null,
+      "generated_summaries": null
+    },
+    "possible_labels": [
+      "apparent_conflict",
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": false,
+    "rationale": "A qualifying linked relevance result without generated summaries is shared. A generated answer or unlinked result fails the selected V08 search witness; no internal processing modeled.",
+    "source": "V08 section 4.3; C search",
+    "title": "Search",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "search",
+      "primary_search": true,
+      "links_to_source": null,
+      "relevance_excerpts": true,
+      "generated_summaries": null,
+      "exclusive_search_use": true,
+      "internal_model_processing": false
+    },
+    "domain": {
+      "links_to_source": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: search=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict",
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search-01",
+    "family": "search",
+    "facts": {
+      "links_to_source": null,
+      "generated_summaries": false
+    },
+    "possible_labels": [
+      "apparent_conflict",
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": false,
+    "rationale": "A qualifying linked relevance result without generated summaries is shared. A generated answer or unlinked result fails the selected V08 search witness; no internal processing modeled.",
+    "source": "V08 section 4.3; C search",
+    "title": "Search",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "search",
+      "primary_search": true,
+      "links_to_source": null,
+      "relevance_excerpts": true,
+      "generated_summaries": false,
+      "exclusive_search_use": true,
+      "internal_model_processing": false
+    },
+    "domain": {
+      "links_to_source": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: search=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict",
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search-02",
+    "family": "search",
+    "facts": {
+      "links_to_source": null,
+      "generated_summaries": true
+    },
+    "possible_labels": [
+      "apparent_conflict"
+    ],
+    "complete": false,
+    "rationale": "A qualifying linked relevance result without generated summaries is shared. A generated answer or unlinked result fails the selected V08 search witness; no internal processing modeled.",
+    "source": "V08 section 4.3; C search",
+    "title": "Search",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "search",
+      "primary_search": true,
+      "links_to_source": null,
+      "relevance_excerpts": true,
+      "generated_summaries": true,
+      "exclusive_search_use": true,
+      "internal_model_processing": false
+    },
+    "domain": {
+      "links_to_source": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: search=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search-03",
+    "family": "search",
+    "facts": {
+      "links_to_source": false,
+      "generated_summaries": null
+    },
+    "possible_labels": [
+      "apparent_conflict"
+    ],
+    "complete": false,
+    "rationale": "A qualifying linked relevance result without generated summaries is shared. A generated answer or unlinked result fails the selected V08 search witness; no internal processing modeled.",
+    "source": "V08 section 4.3; C search",
+    "title": "Search",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "search",
+      "primary_search": true,
+      "links_to_source": false,
+      "relevance_excerpts": true,
+      "generated_summaries": null,
+      "exclusive_search_use": true,
+      "internal_model_processing": false
+    },
+    "domain": {
+      "links_to_source": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: search=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search-04",
+    "family": "search",
+    "facts": {
+      "links_to_source": false,
+      "generated_summaries": false
+    },
+    "possible_labels": [
+      "apparent_conflict"
+    ],
+    "complete": true,
+    "rationale": "A qualifying linked relevance result without generated summaries is shared. A generated answer or unlinked result fails the selected V08 search witness; no internal processing modeled.",
+    "source": "V08 section 4.3; C search",
+    "title": "Search",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "search",
+      "primary_search": true,
+      "links_to_source": false,
+      "relevance_excerpts": true,
+      "generated_summaries": false,
+      "exclusive_search_use": true,
+      "internal_model_processing": false
+    },
+    "domain": {
+      "links_to_source": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: search=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search-05",
+    "family": "search",
+    "facts": {
+      "links_to_source": false,
+      "generated_summaries": true
+    },
+    "possible_labels": [
+      "apparent_conflict"
+    ],
+    "complete": true,
+    "rationale": "A qualifying linked relevance result without generated summaries is shared. A generated answer or unlinked result fails the selected V08 search witness; no internal processing modeled.",
+    "source": "V08 section 4.3; C search",
+    "title": "Search",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "search",
+      "primary_search": true,
+      "links_to_source": false,
+      "relevance_excerpts": true,
+      "generated_summaries": true,
+      "exclusive_search_use": true,
+      "internal_model_processing": false
+    },
+    "domain": {
+      "links_to_source": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: search=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search-06",
+    "family": "search",
+    "facts": {
+      "links_to_source": true,
+      "generated_summaries": null
+    },
+    "possible_labels": [
+      "apparent_conflict",
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": false,
+    "rationale": "A qualifying linked relevance result without generated summaries is shared. A generated answer or unlinked result fails the selected V08 search witness; no internal processing modeled.",
+    "source": "V08 section 4.3; C search",
+    "title": "Search",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "search",
+      "primary_search": true,
+      "links_to_source": true,
+      "relevance_excerpts": true,
+      "generated_summaries": null,
+      "exclusive_search_use": true,
+      "internal_model_processing": false
+    },
+    "domain": {
+      "links_to_source": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: search=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict",
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search-07",
+    "family": "search",
+    "facts": {
+      "links_to_source": true,
+      "generated_summaries": false
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": true,
+    "rationale": "A qualifying linked relevance result without generated summaries is shared. A generated answer or unlinked result fails the selected V08 search witness; no internal processing modeled.",
+    "source": "V08 section 4.3; C search",
+    "title": "Search",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "search",
+      "primary_search": true,
+      "links_to_source": true,
+      "relevance_excerpts": true,
+      "generated_summaries": false,
+      "exclusive_search_use": true,
+      "internal_model_processing": false
+    },
+    "domain": {
+      "links_to_source": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: search=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search-08",
+    "family": "search",
+    "facts": {
+      "links_to_source": true,
+      "generated_summaries": true
+    },
+    "possible_labels": [
+      "apparent_conflict"
+    ],
+    "complete": true,
+    "rationale": "A qualifying linked relevance result without generated summaries is shared. A generated answer or unlinked result fails the selected V08 search witness; no internal processing modeled.",
+    "source": "V08 section 4.3; C search",
+    "title": "Search",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "search",
+      "primary_search": true,
+      "links_to_source": true,
+      "relevance_excerpts": true,
+      "generated_summaries": true,
+      "exclusive_search_use": true,
+      "internal_model_processing": false
+    },
+    "domain": {
+      "links_to_source": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: search=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "apparent_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "activity-00",
+    "family": "activity",
+    "facts": {
+      "activity": null
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict",
+      "no_disagreement_established"
+    ],
+    "complete": false,
+    "rationale": "Same record agrees for generative training and opposes for indirect generative inference. Primitive activity determines the parameter-modification fact.",
+    "source": "V08 sections 4.1,4.2; C ai-train,ai-input",
+    "title": "Activity",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "unknown",
+      "generative_model": true,
+      "modifies_parameters": null,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "activity": [
+        "training",
+        "inference"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=n, ai-use=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no, ai-input=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict",
+        "no_disagreement_established"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "activity-01",
+    "family": "activity",
+    "facts": {
+      "activity": "training"
+    },
+    "possible_labels": [
+      "no_disagreement_established"
+    ],
+    "complete": true,
+    "rationale": "Same record agrees for generative training and opposes for indirect generative inference. Primitive activity determines the parameter-modification fact.",
+    "source": "V08 sections 4.1,4.2; C ai-train,ai-input",
+    "title": "Activity",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "activity": [
+        "training",
+        "inference"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=n, ai-use=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no, ai-input=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "no_disagreement_established"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "activity-02",
+    "family": "activity",
+    "facts": {
+      "activity": "inference"
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": true,
+    "rationale": "Same record agrees for generative training and opposes for indirect generative inference. Primitive activity determines the parameter-modification fact.",
+    "source": "V08 sections 4.1,4.2; C ai-train,ai-input",
+    "title": "Activity",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "inference",
+      "generative_model": true,
+      "modifies_parameters": false,
+      "exclusively_non_generative": false,
+      "primary_search": false,
+      "direct_user_input": false
+    },
+    "domain": {
+      "activity": [
+        "training",
+        "inference"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=n, ai-use=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no, ai-input=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "actor-00",
+    "family": "actor",
+    "facts": {
+      "agent": null
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict",
+      "no_disagreement_established"
+    ],
+    "complete": false,
+    "rationale": "Named AIPREF group replaces wildcard for SpecialBot. C remains one unambiguous wildcard declaration; no C group-precedence assumption.",
+    "source": "A05 section 3.1; RFC9309 section 2.2.1",
+    "title": "Actor",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": null,
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "agent": [
+        "UseBot",
+        "SpecialBot"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_robots",
+        "body": "User-agent: *\nContent-Usage: train-ai=y\nUser-agent: SpecialBot\nContent-Usage: train-ai=n\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict",
+        "no_disagreement_established"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "actor-01",
+    "family": "actor",
+    "facts": {
+      "agent": "UseBot"
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": true,
+    "rationale": "Named AIPREF group replaces wildcard for SpecialBot. C remains one unambiguous wildcard declaration; no C group-precedence assumption.",
+    "source": "A05 section 3.1; RFC9309 section 2.2.1",
+    "title": "Actor",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "agent": [
+        "UseBot",
+        "SpecialBot"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_robots",
+        "body": "User-agent: *\nContent-Usage: train-ai=y\nUser-agent: SpecialBot\nContent-Usage: train-ai=n\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "actor-02",
+    "family": "actor",
+    "facts": {
+      "agent": "SpecialBot"
+    },
+    "possible_labels": [
+      "no_disagreement_established"
+    ],
+    "complete": true,
+    "rationale": "Named AIPREF group replaces wildcard for SpecialBot. C remains one unambiguous wildcard declaration; no C group-precedence assumption.",
+    "source": "A05 section 3.1; RFC9309 section 2.2.1",
+    "title": "Actor",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "SpecialBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "agent": [
+        "UseBot",
+        "SpecialBot"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_robots",
+        "body": "User-agent: *\nContent-Usage: train-ai=y\nUser-agent: SpecialBot\nContent-Usage: train-ai=n\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "no_disagreement_established"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "resource-00",
+    "family": "resource",
+    "facts": {
+      "url": null
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict",
+      "no_comparable_evidence"
+    ],
+    "complete": false,
+    "rationale": "HTTP statement is bound to observed /a representation. Query /b has no AIPREF statement in the fixed record; this is no comparable evidence, not a grant or proof of no latent conflict.",
+    "source": "A05 section 2; C website-scope research profile",
+    "title": "Resource",
+    "context": {
+      "url": null,
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "url": [
+        "https://study.invalid/a",
+        "https://study.invalid/b"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a",
+        "binding": {
+          "url": "https://study.invalid/a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict",
+        "no_comparable_evidence"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "resource-01",
+    "family": "resource",
+    "facts": {
+      "url": "https://study.invalid/a"
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": true,
+    "rationale": "HTTP statement is bound to observed /a representation. Query /b has no AIPREF statement in the fixed record; this is no comparable evidence, not a grant or proof of no latent conflict.",
+    "source": "A05 section 2; C website-scope research profile",
+    "title": "Resource",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "url": [
+        "https://study.invalid/a",
+        "https://study.invalid/b"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a",
+        "binding": {
+          "url": "https://study.invalid/a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "resource-02",
+    "family": "resource",
+    "facts": {
+      "url": "https://study.invalid/b"
+    },
+    "possible_labels": [
+      "no_comparable_evidence"
+    ],
+    "complete": true,
+    "rationale": "HTTP statement is bound to observed /a representation. Query /b has no AIPREF statement in the fixed record; this is no comparable evidence, not a grant or proof of no latent conflict.",
+    "source": "A05 section 2; C website-scope research profile",
+    "title": "Resource",
+    "context": {
+      "url": "https://study.invalid/b",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "url": [
+        "https://study.invalid/a",
+        "https://study.invalid/b"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a",
+        "binding": {
+          "url": "https://study.invalid/a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "no_comparable_evidence"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "representation-00",
+    "family": "representation",
+    "facts": {
+      "representation": null
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict",
+      "no_comparable_evidence"
+    ],
+    "complete": false,
+    "rationale": "Query representation changes, fixed HTTP representation binding does not. No inferred AIPREF inheritance to another representation.",
+    "source": "A05 section 2",
+    "title": "Representation",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": null,
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "representation": [
+        "rep-a",
+        "rep-b"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a",
+        "binding": {
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict",
+        "no_comparable_evidence"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "representation-01",
+    "family": "representation",
+    "facts": {
+      "representation": "rep-a"
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": true,
+    "rationale": "Query representation changes, fixed HTTP representation binding does not. No inferred AIPREF inheritance to another representation.",
+    "source": "A05 section 2",
+    "title": "Representation",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "representation": [
+        "rep-a",
+        "rep-b"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a",
+        "binding": {
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "representation-02",
+    "family": "representation",
+    "facts": {
+      "representation": "rep-b"
+    },
+    "possible_labels": [
+      "no_comparable_evidence"
+    ],
+    "complete": true,
+    "rationale": "Query representation changes, fixed HTTP representation binding does not. No inferred AIPREF inheritance to another representation.",
+    "source": "A05 section 2",
+    "title": "Representation",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-b",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "representation": [
+        "rep-a",
+        "rep-b"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a",
+        "binding": {
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "no_comparable_evidence"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "native_resolution-00",
+    "family": "native_resolution",
+    "facts": {
+      "agent": null
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict",
+      "no_disagreement_established"
+    ],
+    "complete": false,
+    "rationale": "UseBot applicable native y+n resolves n before C comparison (agreement). SpecialBot y+y opposes C n. Native-disagreement flag is separate.",
+    "source": "V08 section 5.1; A05 sections 2,3.1",
+    "title": "Native resolution",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": null,
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "agent": [
+        "UseBot",
+        "SpecialBot"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "aipref_robots",
+        "body": "User-agent: *\nContent-Usage: train-ai=n\nUser-agent: SpecialBot\nContent-Usage: train-ai=y\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict",
+        "no_disagreement_established"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "native_resolution-01",
+    "family": "native_resolution",
+    "facts": {
+      "agent": "UseBot"
+    },
+    "possible_labels": [
+      "no_disagreement_established"
+    ],
+    "complete": true,
+    "rationale": "UseBot applicable native y+n resolves n before C comparison (agreement). SpecialBot y+y opposes C n. Native-disagreement flag is separate.",
+    "source": "V08 section 5.1; A05 sections 2,3.1",
+    "title": "Native resolution",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "agent": [
+        "UseBot",
+        "SpecialBot"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "aipref_robots",
+        "body": "User-agent: *\nContent-Usage: train-ai=n\nUser-agent: SpecialBot\nContent-Usage: train-ai=y\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "no_disagreement_established"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "native_resolution-02",
+    "family": "native_resolution",
+    "facts": {
+      "agent": "SpecialBot"
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": true,
+    "rationale": "UseBot applicable native y+n resolves n before C comparison (agreement). SpecialBot y+y opposes C n. Native-disagreement flag is separate.",
+    "source": "V08 section 5.1; A05 sections 2,3.1",
+    "title": "Native resolution",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "SpecialBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false
+    },
+    "domain": {
+      "agent": [
+        "UseBot",
+        "SpecialBot"
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "aipref_robots",
+        "body": "User-agent: *\nContent-Usage: train-ai=n\nUser-agent: SpecialBot\nContent-Usage: train-ai=y\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search_completeness-00",
+    "family": "search_completeness",
+    "facts": {
+      "primary_search": null,
+      "generated_summaries": null
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict",
+      "indeterminate_interpretation"
+    ],
+    "complete": false,
+    "rationale": "Control: generated summaries disprove qualifying search even if primary purpose is search. Qualifying internal training has unsettled C search mapping, labeled indeterminate, not a theorem witness.",
+    "source": "V08 sections 4.1,4.3; C definitions",
+    "title": "Search completeness",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": null,
+      "links_to_source": true,
+      "relevance_excerpts": true,
+      "exclusive_search_use": true,
+      "generated_summaries": null
+    },
+    "domain": {
+      "primary_search": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict",
+        "indeterminate_interpretation"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search_completeness-01",
+    "family": "search_completeness",
+    "facts": {
+      "primary_search": null,
+      "generated_summaries": false
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict",
+      "indeterminate_interpretation"
+    ],
+    "complete": false,
+    "rationale": "Control: generated summaries disprove qualifying search even if primary purpose is search. Qualifying internal training has unsettled C search mapping, labeled indeterminate, not a theorem witness.",
+    "source": "V08 sections 4.1,4.3; C definitions",
+    "title": "Search completeness",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": null,
+      "links_to_source": true,
+      "relevance_excerpts": true,
+      "exclusive_search_use": true,
+      "generated_summaries": false
+    },
+    "domain": {
+      "primary_search": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict",
+        "indeterminate_interpretation"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search_completeness-02",
+    "family": "search_completeness",
+    "facts": {
+      "primary_search": null,
+      "generated_summaries": true
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": false,
+    "rationale": "Control: generated summaries disprove qualifying search even if primary purpose is search. Qualifying internal training has unsettled C search mapping, labeled indeterminate, not a theorem witness.",
+    "source": "V08 sections 4.1,4.3; C definitions",
+    "title": "Search completeness",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": null,
+      "links_to_source": true,
+      "relevance_excerpts": true,
+      "exclusive_search_use": true,
+      "generated_summaries": true
+    },
+    "domain": {
+      "primary_search": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search_completeness-03",
+    "family": "search_completeness",
+    "facts": {
+      "primary_search": false,
+      "generated_summaries": null
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": false,
+    "rationale": "Control: generated summaries disprove qualifying search even if primary purpose is search. Qualifying internal training has unsettled C search mapping, labeled indeterminate, not a theorem witness.",
+    "source": "V08 sections 4.1,4.3; C definitions",
+    "title": "Search completeness",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false,
+      "links_to_source": true,
+      "relevance_excerpts": true,
+      "exclusive_search_use": true,
+      "generated_summaries": null
+    },
+    "domain": {
+      "primary_search": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search_completeness-04",
+    "family": "search_completeness",
+    "facts": {
+      "primary_search": false,
+      "generated_summaries": false
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": true,
+    "rationale": "Control: generated summaries disprove qualifying search even if primary purpose is search. Qualifying internal training has unsettled C search mapping, labeled indeterminate, not a theorem witness.",
+    "source": "V08 sections 4.1,4.3; C definitions",
+    "title": "Search completeness",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false,
+      "links_to_source": true,
+      "relevance_excerpts": true,
+      "exclusive_search_use": true,
+      "generated_summaries": false
+    },
+    "domain": {
+      "primary_search": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search_completeness-05",
+    "family": "search_completeness",
+    "facts": {
+      "primary_search": false,
+      "generated_summaries": true
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": true,
+    "rationale": "Control: generated summaries disprove qualifying search even if primary purpose is search. Qualifying internal training has unsettled C search mapping, labeled indeterminate, not a theorem witness.",
+    "source": "V08 sections 4.1,4.3; C definitions",
+    "title": "Search completeness",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": false,
+      "links_to_source": true,
+      "relevance_excerpts": true,
+      "exclusive_search_use": true,
+      "generated_summaries": true
+    },
+    "domain": {
+      "primary_search": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search_completeness-06",
+    "family": "search_completeness",
+    "facts": {
+      "primary_search": true,
+      "generated_summaries": null
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict",
+      "indeterminate_interpretation"
+    ],
+    "complete": false,
+    "rationale": "Control: generated summaries disprove qualifying search even if primary purpose is search. Qualifying internal training has unsettled C search mapping, labeled indeterminate, not a theorem witness.",
+    "source": "V08 sections 4.1,4.3; C definitions",
+    "title": "Search completeness",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": true,
+      "links_to_source": true,
+      "relevance_excerpts": true,
+      "exclusive_search_use": true,
+      "generated_summaries": null
+    },
+    "domain": {
+      "primary_search": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict",
+        "indeterminate_interpretation"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search_completeness-07",
+    "family": "search_completeness",
+    "facts": {
+      "primary_search": true,
+      "generated_summaries": false
+    },
+    "possible_labels": [
+      "indeterminate_interpretation"
+    ],
+    "complete": true,
+    "rationale": "Control: generated summaries disprove qualifying search even if primary purpose is search. Qualifying internal training has unsettled C search mapping, labeled indeterminate, not a theorem witness.",
+    "source": "V08 sections 4.1,4.3; C definitions",
+    "title": "Search completeness",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": true,
+      "links_to_source": true,
+      "relevance_excerpts": true,
+      "exclusive_search_use": true,
+      "generated_summaries": false
+    },
+    "domain": {
+      "primary_search": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "indeterminate_interpretation"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  },
+  {
+    "id": "search_completeness-08",
+    "family": "search_completeness",
+    "facts": {
+      "primary_search": true,
+      "generated_summaries": true
+    },
+    "possible_labels": [
+      "confirmed_unresolved_conflict"
+    ],
+    "complete": true,
+    "rationale": "Control: generated summaries disprove qualifying search even if primary purpose is search. Qualifying internal training has unsettled C search mapping, labeled indeterminate, not a theorem witness.",
+    "source": "V08 sections 4.1,4.3; C definitions",
+    "title": "Search completeness",
+    "context": {
+      "url": "https://study.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "controlled-i5",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "scenario": {
+      "operation": "training",
+      "generative_model": true,
+      "modifies_parameters": true,
+      "exclusively_non_generative": false,
+      "primary_search": true,
+      "links_to_source": true,
+      "relevance_excerpts": true,
+      "exclusive_search_use": true,
+      "generated_summaries": true
+    },
+    "domain": {
+      "primary_search": [
+        false,
+        true
+      ],
+      "generated_summaries": [
+        false,
+        true
+      ]
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "body": null,
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "context": {},
+        "source_url": "https://study.invalid/a"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "headers": null,
+        "context": {},
+        "source_url": "https://study.invalid/robots.txt"
+      }
+    ],
+    "expected": {
+      "possible_labels": [
+        "confirmed_unresolved_conflict"
+      ]
+    },
+    "suite": "phase5",
+    "version": "PW-I5-v1"
+  }
+]

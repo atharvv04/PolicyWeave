@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this software version and identify the case suite used."
+title: "PolicyWeave: An Open-Source Interoperability Testbed for Machine-Readable Web AI Usage Policies"
+type: software
+authors:
+  - family-names: Bhatt
+    given-names: Atharv
+version: "0.3.0rc1"
+license: MIT
+keywords:
+  - Web interoperability
+  - conformance testing
+  - AIPREF
+  - Content Signals

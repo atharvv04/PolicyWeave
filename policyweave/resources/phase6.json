@@ -1,0 +1,1160 @@
+[
+  {
+    "id": "W01",
+    "title": "Generative and exclusively non-generative training",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {}
+      },
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": true,
+          "primary_search": false
+        },
+        "context": {}
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "A",
+      "opposition": true,
+      "agreement": false
+    },
+    "rationale": "Generative parameter modification outside search is a shared opposing witness. Non-generative region does not erase existence.",
+    "source": "V08 sections 2,4.1,4.3; C ai-train",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W02",
+    "title": "Restricted exclusively non-generative domain",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": true,
+          "primary_search": false
+        },
+        "context": {}
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "C",
+      "opposition": false,
+      "agreement": false
+    },
+    "rationale": "V08 excludes all uses in this explicitly restricted domain; this is not a global no-conflict claim.",
+    "source": "V08 sections 2,4.1",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W03",
+    "title": "Training agreement and inference opposition",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=n, ai-use=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no, ai-input=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {}
+      },
+      {
+        "scenario": {
+          "operation": "inference",
+          "generative_model": true,
+          "modifies_parameters": false,
+          "direct_user_input": false,
+          "primary_search": false
+        },
+        "context": {}
+      }
+    ],
+    "pairs": [
+      "train-ai",
+      "ai-use"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "A",
+      "opposition": true,
+      "agreement": true
+    },
+    "rationale": "Training values agree, indirect inference opposes; both existential flags are true.",
+    "source": "V08 sections 4.1,4.2; C ai-train,ai-input",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W04",
+    "title": "Direct and indirect input",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-input=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "inference",
+          "generative_model": true,
+          "modifies_parameters": false,
+          "direct_user_input": false,
+          "primary_search": false
+        },
+        "context": {}
+      },
+      {
+        "scenario": {
+          "operation": "inference",
+          "generative_model": true,
+          "modifies_parameters": false,
+          "direct_user_input": true,
+          "primary_search": false
+        },
+        "context": {}
+      }
+    ],
+    "pairs": [
+      "ai-use"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "A",
+      "opposition": true,
+      "agreement": false
+    },
+    "rationale": "Indirect generative input witnesses opposition; directly user-provided asset is excluded from V08 ai-use.",
+    "source": "V08 section 4.2; C ai-input",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W05",
+    "title": "Restricted direct-input domain",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-input=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "inference",
+          "generative_model": true,
+          "modifies_parameters": false,
+          "direct_user_input": true,
+          "primary_search": false
+        },
+        "context": {}
+      }
+    ],
+    "pairs": [
+      "ai-use"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "C",
+      "opposition": false,
+      "agreement": false
+    },
+    "rationale": "Every listed use is outside ai-use, with known directness; no invented input permission.",
+    "source": "V08 section 4.2",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W06",
+    "title": "Linked search and generated summaries",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: search=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "search",
+          "primary_search": true,
+          "links_to_source": true,
+          "relevance_excerpts": true,
+          "generated_summaries": false,
+          "exclusive_search_use": true,
+          "internal_model_processing": false
+        },
+        "context": {}
+      },
+      {
+        "scenario": {
+          "operation": "search",
+          "primary_search": true,
+          "links_to_source": true,
+          "relevance_excerpts": true,
+          "generated_summaries": true,
+          "exclusive_search_use": true,
+          "internal_model_processing": false
+        },
+        "context": {}
+      }
+    ],
+    "pairs": [
+      "search"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "A",
+      "opposition": true,
+      "agreement": false
+    },
+    "rationale": "Linked relevance results without summaries witness shared search opposition; generated summaries do not.",
+    "source": "V08 section 4.3; C search",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W07",
+    "title": "Native deny wins before C agreement",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "aipref_robots",
+        "body": "User-agent: *\nContent-Usage: train-ai=n\n"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {}
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "B",
+      "opposition": false,
+      "agreement": true
+    },
+    "rationale": "Native y+n resolves n, agreeing with C; raw opposition remains separate.",
+    "source": "V08 section 5.1; A05 sections 2,3.1",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W08",
+    "title": "Different native crawler queries",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_robots",
+        "body": "User-agent: *\nContent-Usage: train-ai=y\nUser-agent: SpecialBot\nContent-Usage: train-ai=n\n"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {
+          "agent": "UseBot"
+        }
+      },
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {
+          "agent": "SpecialBot"
+        }
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "A",
+      "opposition": true,
+      "agreement": true
+    },
+    "rationale": "UseBot witnesses opposition, SpecialBot agreement. C remains single wildcard; no C group precedence.",
+    "source": "A05 section 3.1; RFC9309 section 2.2.1",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W09",
+    "title": "Restricted named-crawler query",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_robots",
+        "body": "User-agent: *\nContent-Usage: train-ai=y\nUser-agent: SpecialBot\nContent-Usage: train-ai=n\n"
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {
+          "agent": "SpecialBot"
+        }
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "B",
+      "opposition": false,
+      "agreement": true
+    },
+    "rationale": "Named native denial agrees on the whole declared single-actor shared space.",
+    "source": "A05 section 3.1; V08 section 5.1",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W10",
+    "title": "Distinct-origin statements",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {
+          "url": "https://other.invalid/a"
+        },
+        "source_url": "https://other.invalid/robots.txt"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {}
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "C",
+      "opposition": false,
+      "agreement": false
+    },
+    "rationale": "Known source/target origins differ; these observed statements have no shared origin attachment. Never a deployed cross-origin conflict.",
+    "source": "A05 section 2; C same-origin research scope restriction",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W11",
+    "title": "Fixed HTTP binding across representation queries",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {
+          "representation": "rep-a"
+        }
+      },
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {
+          "representation": "rep-b"
+        }
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "A",
+      "opposition": true,
+      "agreement": false
+    },
+    "rationale": "Observed rep-a gives a witness; rep-b cannot inherit that HTTP preference. Rep-b task alone has no comparable evidence.",
+    "source": "A05 section 2",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W12",
+    "title": "Missing attachment actor",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {
+          "agent": null
+        }
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "D",
+      "opposition": false,
+      "agreement": false
+    },
+    "rationale": "Missing evidence identity cannot be invented as an activity witness.",
+    "source": "A05 section 3.1; declared identity profile",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W13",
+    "title": "Repeated Content Signals",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\nContent-Signal: ai-train=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {}
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "D",
+      "opposition": false,
+      "agreement": false
+    },
+    "rationale": "Pinned sources do not supply the arbitrary repeated-statement resolver supported by this profile.",
+    "source": "C published definitions; dossier C support restriction",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W14",
+    "title": "Agent-specific Content Signals",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: SpecialBot\nContent-Signal: ai-train=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {
+          "agent": "SpecialBot"
+        }
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "D",
+      "opposition": false,
+      "agreement": false
+    },
+    "rationale": "Matching the name does not authorize importing REP attachment into C.",
+    "source": "C published definitions; dossier C support restriction",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W15",
+    "title": "Wrong-typed native value",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=?1"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {}
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "D",
+      "opposition": false,
+      "agreement": false
+    },
+    "rationale": "A Structured Field Boolean is not token y/n; native unknown is not a satisfiable allow variable.",
+    "source": "V08 sections 6.5,6.5.1",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W16",
+    "title": "Absent native training category",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": false
+        },
+        "context": {}
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "D",
+      "opposition": false,
+      "agreement": false
+    },
+    "rationale": "No observed effective train-ai value; search allowance is not training consent.",
+    "source": "V08 sections 4.1,4.3,6.5.1",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W17",
+    "title": "Qualifying internal search training",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y, search=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no, search=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "primary_search": true,
+          "links_to_source": true,
+          "relevance_excerpts": true,
+          "generated_summaries": false,
+          "exclusive_search_use": true,
+          "internal_model_processing": true,
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false
+        },
+        "context": {}
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "D",
+      "opposition": false,
+      "agreement": false
+    },
+    "rationale": "V08 search override is native; C internal processing correspondence remains unsettled.",
+    "source": "V08 section 4.3; C search definition",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  },
+  {
+    "id": "W18",
+    "title": "Search-completeness falsifier",
+    "context": {
+      "url": "https://controlled.invalid/a",
+      "agent": "UseBot",
+      "representation": "rep-a",
+      "episode": "constructed-w6",
+      "observed_at": "2026-10-26T00:00:00+00:00"
+    },
+    "declarations": [
+      {
+        "kind": "aipref_http",
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "binding": {
+          "url": "https://controlled.invalid/a",
+          "representation": "rep-a"
+        }
+      },
+      {
+        "kind": "cloudflare_robots",
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n"
+      }
+    ],
+    "worlds": [
+      {
+        "scenario": {
+          "operation": "training",
+          "generative_model": true,
+          "modifies_parameters": true,
+          "exclusively_non_generative": false,
+          "primary_search": true,
+          "generated_summaries": true,
+          "links_to_source": true,
+          "relevance_excerpts": true,
+          "exclusive_search_use": true
+        },
+        "context": {}
+      }
+    ],
+    "pairs": [
+      "train-ai"
+    ],
+    "domain_complete": true,
+    "expected": {
+      "label": "A",
+      "opposition": true,
+      "agreement": false
+    },
+    "rationale": "Generated summaries defeat qualifying search; ordinary generative training still supplies a witness. Tests the known v5 shortcut without changing expected outcome.",
+    "source": "V08 sections 4.1,4.3",
+    "assumptions": [
+      "Constructed common context, never observed downstream use",
+      "A05/V08 experimental; single-wildcard C scope research profile unless explicitly unsupported",
+      "Conclusions restricted to the listed finite comparison domain"
+    ],
+    "suite": "phase6",
+    "version": "PW-W6-v1"
+  }
+]

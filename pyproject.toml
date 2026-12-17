@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools==75.8.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "policyweave"
+version = "0.3.0rc1"
+authors = [{name = "Atharv Bhatt"}]
+license = {file = "LICENSE"}
+description = "Offline interoperability fixtures and diagnostics for Web AI usage signals"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["http-sf==1.5.0", "typing_extensions==4.16.0"]
+
+[project.scripts]
+policyweave = "policyweave.cli:main"
+
+[tool.setuptools]
+packages = ["policyweave"]
+include-package-data = false
+license-files = ["LICENSE*", "NOTICE*"]
+
+[tool.setuptools.package-data]
+policyweave = ["resources/*.json", "static/*.css", "static/*.js", "static/*.html", "static/*.svg"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"

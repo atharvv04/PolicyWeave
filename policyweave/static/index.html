@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PolicyWeave · Web policy testbed</title>
+<link rel="stylesheet" href="/demo.css">
+<script defer src="/demo.js"></script>
+</head>
+<body>
+<header><div class="wrap head">
+<a href="#scenario" class="brand" aria-label="PolicyWeave home">
+<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke-width="4" stroke-linecap="round">
+<path d="M4 12 C16 12 20 29 32 29 M4 5 C16 5 20 22 32 22" stroke="#c88345"/>
+<path d="M4 23 C16 23 20 6 32 6 M4 30 C16 30 20 13 32 13" stroke="#006557"/>
+<path d="M15 9 L21 14 M11 14 L17 19" stroke="#c88345"/>
+</svg>PolicyWeave</a>
+<nav aria-label="Workspace"><a href="#scenario">Scenario</a><a href="#witnesses">Witnesses</a><a href="#library">Case library</a><a href="#guide">Guide</a></nav>
+<span id="version"></span>
+</div></header>
+<noscript>Enable JavaScript to run the interactive testbed, or use the PolicyWeave CLI.</noscript>
+<main class="wrap">
+<section id="scenario">
+<h1>Compare AI usage policies</h1>
+<p class="intro">Test how AIPREF and Content Signals apply to one hypothetical use of the same content.</p>
+<div id="samples" class="row" aria-label="Constructed examples"></div>
+<div class="split">
+<form id="editor" class="panel" autocomplete="off">
+<div class="between"><h2>Policy inputs</h2><button class="text" id="clear" type="button">Clear policies</button></div>
+<label for="http">HTTP response <small>AIPREF</small></label>
+<textarea id="http" spellcheck="false" rows="2" maxlength="2048" placeholder="Content-Usage: train-ai=y"></textarea>
+<label for="robots">robots.txt <small>Content Signals &amp; AIPREF</small></label>
+<textarea id="robots" spellcheck="false" rows="4" maxlength="4096" placeholder="User-agent: *&#10;Content-Signal: ai-train=no"></textarea>
+<label for="operation">Intended activity</label>
+<select id="operation"><option value="training">Training</option><option value="inference">Inference</option><option value="search">Search</option></select>
+<details id="settings"><summary>Scenario and attachment</summary>
+<p>Blank fields mean unknown. HTTP fields describe the selected representation on controlled.invalid. Editing a field defines a new hypothetical observation.</p>
+<div class="inputs">
+<label>Resource path<input id="path" maxlength="256" placeholder="/article"></label>
+<label>Crawler token<input id="actor" maxlength="64" placeholder="UseBot"></label>
+<label>Representation<input id="representation" maxlength="64" placeholder="rep-a"></label>
+</div>
+<div class="inputs" id="facts"></div>
+</details>
+<button class="primary" type="submit">Run comparison <span aria-hidden="true">→</span></button>
+<p class="note">Pasted text goes to this server for analysis. No URL fetching or application storage. Only enter public, non-sensitive text.</p>
+</form>
+<section class="panel report" aria-label="Diagnostic" aria-live="polite">
+<div class="between"><h2>Diagnostic</h2><button id="download" class="text" disabled>Download JSON ↓</button></div>
+<div id="output">Choose an example or enter a policy.</div>
+</section>
+</div>
+</section>
+<section id="witnesses" hidden>
+<h1>Find a policy-level witness</h1>
+<p class="intro">Does any use in a specified set satisfy both scopes and expose opposing values? Run both implementations on the same author-designed PW-W6-v1 cases.</p>
+<label for="pick">Constructed case</label><select id="pick"></select>
+<div id="worlds" aria-live="polite"></div>
+</section>
+<section id="library" hidden>
+<h1>Case library</h1>
+<p class="intro">Browse separately versioned test resources. Expectations are author-derived and answer different questions across suites.</p>
+<div class="inputs">
+<label>Suite<select id="suite"><option value="">All suites</option><option value="phase3">Phase 3 · Scenario labels</option><option value="phase4">Phase 4 · Metamorphic relations</option><option value="phase5">Phase 5 · Context variation</option><option value="phase6">Phase 6 · Existential witnesses</option></select></label>
+<label>Find a case<input id="query" type="search" placeholder="Search IDs or text"></label>
+</div>
+<p id="count" role="status"></p>
+<div id="catalog"></div>
+</section>
+<section id="guide" hidden>
+<h1>Using the testbed</h1>
+<div class="panel prose">
+<h2>Try it in one minute</h2>
+<ol><li>Start in <a href="#scenario">Scenario</a>. Choose “Training” to load W01's first constructed use. The HTTP token <code>y</code> and robots signal <code>no</code> oppose each other for the stated task.</li>
+<li>Expand scenario and attachment. Change “Modifies parameters” to unknown, then run again. The activity is now insufficiently specified to confirm opposition.</li>
+<li>Inspect the evidence, including missing categories. Download JSON to retain the exact input, context, byte spans and reasoning.</li>
+<li>In <a href="#witnesses">Witnesses</a>, run W03 to see agreement and opposition for different hypothetical uses of the same policies.</li></ol>
+<h2>How to read the output</h2>
+<p>Raw opposition only means a mixture of allow and disallow somewhere. Check the effective values, category and applicability. A missing value never grants permission. No comparison result resolves legal obligations or demonstrates real downstream use.</p>
+<p>The scenario editor assumes a single constructed episode at 2026-10-26 00:00 UTC. Input paths refer to <code>https://controlled.invalid</code>. Pasted HTTP lines are combined in order. There is no request to this origin. Inference assumes no user-supplied URL reference unless flagged. Select the ambiguity flag to abstain when unsure.</p>
+<p>The witness view uses fixed domains and attachments. A means at least one opposing use. B requires a nonempty shared space with agreement throughout. C requires demonstrated disjointness. D leaves the question open. All four classes apply only within the listed domain.</p>
+<h2>Supported profile and sources</h2>
+<ul>
+<li><a href="https://www.rfc-editor.org/rfc/rfc9309.html#section-2.2">RFC 9309 §2.2</a> — bounded crawler group and path checks. Crawl access never implies permission to use content.</li>
+<li><a href="https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html">AIPREF attach-05 §§2–3</a> with <a href="https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html">vocab-08 §§4–6</a> — experimental draft combination. HTTP attachment is representation-specific. Only literal AIPREF path prefixes are supported. Separate applicable statements resolve disallow before allow within AIPREF.</li>
+<li><a href="https://blog.cloudflare.com/content-signals-policy/">Cloudflare Content Signals Policy, 24 September 2025</a> — one unambiguous wildcard-only signal statement per same-origin document. This scope is a research assumption. Agent-specific, repeated or extended signals are unsupported.</li>
+</ul>
+<p>AI.TXT, TDMRep, licensing, legal authorization, general conflict resolution and arbitrary cross-category equivalence are outside this implementation.</p>
+<h2>Reproduce locally</h2>
+<p>In a fresh Python 3.13 environment, run from the unpacked release directory. See README and DEPLOY.md for environment and deployment details.</p>
+<pre>python -m pip install .
+policyweave cases --suite phase6
+policyweave witness W01
+policyweave reproduce
+policyweave demo</pre>
+<p>Editor limits are 16 KiB per JSON request, 2,048 HTTP characters and 4,096 robots.txt characters across at most 40 lines with two asterisks per line. Enter only Content-Usage response fields. Unsupported records may be ignored by the bounded parser. For private inputs use a local installation.</p>
+</div>
+</section>
+<p role="alert" id="error" hidden></p>
+</main>
+<footer class="wrap">Atharv Bhatt · MIT · Experimental AIPREF attach-05 / vocab-08 · Restricted Content Signals profile · <a href="#guide">Sources and limits</a></footer>
+</body>
+</html>

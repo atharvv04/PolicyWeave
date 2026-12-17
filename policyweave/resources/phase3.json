@@ -1,0 +1,2877 @@
+[
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T01",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T01-representation",
+      "url": "https://t01.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y;note=\"licensed\""
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "training-parameter",
+    "id": "T01",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Training parameter",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Generative parameter modification with explicit no-search facts is a shared witness; parameter ignored under V08 6.5.2.",
+    "expected": {
+      "label": "confirmed_unresolved_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T02",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T02-representation",
+      "url": "https://t02.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=n"
+          ],
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "http-wire-order",
+    "id": "T02",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Http wire order",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-6.5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://www.rfc-editor.org/rfc/rfc9651.html#section-4.2.2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Last duplicate key across combined field lines yields allow, opposed by C no; not native deny-wins between duplicates.",
+    "expected": {
+      "label": "confirmed_unresolved_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T03",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T03-representation",
+      "url": "https://t03.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "body": "User-agent: *\nContent-Usage: train-ai=n\nContent-Usage: /catalog train-ai=y\n",
+        "context": {},
+        "kind": "aipref_robots"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "aipref-longest-path",
+    "id": "T03",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Aipref longest path",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-3.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "The /catalog statement replaces broader denial for this path; known training witness opposes C.",
+    "expected": {
+      "label": "confirmed_unresolved_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T04",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T04-representation",
+      "url": "https://t04.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-input=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "service-rag",
+    "id": "T04",
+    "scenario": {
+      "direct_user_input": false,
+      "generative_model": true,
+      "modifies_parameters": false,
+      "operation": "inference",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Service rag",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.2, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Service retrieved input to a generative model, no parameter change, no direct input and no search: opposed known input preferences.",
+    "expected": {
+      "label": "confirmed_unresolved_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T05",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T05-representation",
+      "url": "https://t05.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=n, train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-input=yes\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "inference-with-other-training",
+    "id": "T05",
+    "scenario": {
+      "direct_user_input": false,
+      "generative_model": true,
+      "modifies_parameters": false,
+      "operation": "inference",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Inference with other training",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.2, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Inference values oppose; the separate training preference does not change the inference witness.",
+    "expected": {
+      "label": "confirmed_unresolved_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T06",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T06-representation",
+      "url": "https://t06.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "search=n, train-ai=y, ai-use=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: search=yes\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "search-priority",
+    "id": "T06",
+    "scenario": {
+      "exclusive_search_use": true,
+      "generated_summaries": false,
+      "internal_model_processing": false,
+      "links_to_source": true,
+      "operation": "search",
+      "primary_search": true,
+      "relevance_excerpts": true
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Search priority",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.3, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Qualifying search chooses search despite opposite native ai-use/training values; no internal model processing.",
+    "expected": {
+      "label": "confirmed_unresolved_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T07",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T07-representation",
+      "url": "https://t07.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Usage: train-ai=n\n",
+        "context": {},
+        "kind": "aipref_robots"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=yes\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "native-resolved-still-opposed",
+    "id": "T07",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Native resolved still opposed",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Two native statements resolve to deny, still opposed by C allow; native flag is orthogonal.",
+    "expected": {
+      "label": "confirmed_unresolved_conflict",
+      "native_resolved_disagreement": true
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T08",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T08-representation",
+      "url": "https://t08.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      },
+      {
+        "context": {
+          "agent": null,
+          "episode": null,
+          "observed_at": null,
+          "representation": null,
+          "url": null
+        },
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      }
+    ],
+    "family": "irrelevant-missing-identity",
+    "id": "T08",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Irrelevant missing identity",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Missing identity belongs only to ai-use; it cannot poison the complete training pair.",
+    "expected": {
+      "label": "confirmed_unresolved_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T09",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T09-representation",
+      "url": "https://t09.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "missing-model-purpose",
+    "id": "T09",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": null,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Missing model purpose",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Missing generative-model fact leaves the opposing training witness conditional.",
+    "expected": {
+      "label": "potential_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T10",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T10-representation",
+      "url": "https://t10.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "missing-parameter-change",
+    "id": "T10",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": null,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Missing parameter change",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Parameter modification is unobserved, so no confirmed V08 training witness.",
+    "expected": {
+      "label": "potential_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T11",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T11-representation",
+      "url": "https://t11.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "missing-search-exclusion",
+    "id": "T11",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": null
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Missing search exclusion",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Whether exclusive qualifying search applies is unknown; category priority cannot be assumed absent.",
+    "expected": {
+      "label": "potential_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T12",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T12-representation",
+      "url": "https://t12.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-input=yes\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "missing-directness",
+    "id": "T12",
+    "scenario": {
+      "direct_user_input": null,
+      "generative_model": true,
+      "modifies_parameters": false,
+      "operation": "inference",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Missing directness",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.2, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Input provenance is unobserved; opposed inference declarations remain conditional.",
+    "expected": {
+      "label": "potential_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T13",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T13-representation",
+      "url": "https://t13.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-input=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "missing-training-exclusion",
+    "id": "T13",
+    "scenario": {
+      "direct_user_input": false,
+      "generative_model": true,
+      "modifies_parameters": null,
+      "operation": "inference",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Missing training exclusion",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.2, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Inference must exclude training; unknown parameter modification blocks confirmation.",
+    "expected": {
+      "label": "potential_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T14",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T14-representation",
+      "url": "https://t14.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: search=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "partial-search-facts",
+    "id": "T14",
+    "scenario": {
+      "exclusive_search_use": true,
+      "generated_summaries": false,
+      "internal_model_processing": false,
+      "links_to_source": true,
+      "operation": "search",
+      "primary_search": true,
+      "relevance_excerpts": null
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Partial search facts",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.3, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Relevance purpose of excerpts is missing, with other conventional-search facts known.",
+    "expected": {
+      "label": "potential_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T15",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T15-representation",
+      "url": "https://t15.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {
+          "agent": "SeparateResearchBot"
+        },
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "different-actors",
+    "id": "T15",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Different actors",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "The two known opposite preferences address different actors; not a same-actor opposition.",
+    "expected": {
+      "label": "apparent_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T16",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T16-representation",
+      "url": "https://t16.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {
+          "url": "https://t16.example.test/other/item"
+        },
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "different-resources",
+    "id": "T16",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Different resources",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Different known target URLs explain opposition.",
+    "expected": {
+      "label": "apparent_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T17",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T17-representation",
+      "url": "https://t17.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {
+          "representation": "translated-variant"
+        },
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "different-representations",
+    "id": "T17",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Different representations",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Opposite preferences bind different known representations, not one returned representation.",
+    "expected": {
+      "label": "apparent_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T18",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T18-representation",
+      "url": "https://t18.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "nongenerative-training",
+    "id": "T18",
+    "scenario": {
+      "exclusively_non_generative": true,
+      "generative_model": false,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Nongenerative training",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Exclusively non-generative classifier training is explicitly excluded by V08 4.1; native names do not prove overlap.",
+    "expected": {
+      "label": "apparent_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T19",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T19-representation",
+      "url": "https://t19.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-input=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "direct-upload",
+    "id": "T19",
+    "scenario": {
+      "direct_user_input": true,
+      "generative_model": true,
+      "modifies_parameters": false,
+      "operation": "inference",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Direct upload",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.2, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "User directly supplied input lies outside V08 ai-use despite broad C input label.",
+    "expected": {
+      "label": "apparent_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T20",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T20-representation",
+      "url": "https://t20.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: search=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "generated-search-summary",
+    "id": "T20",
+    "scenario": {
+      "exclusive_search_use": true,
+      "generated_summaries": true,
+      "internal_model_processing": false,
+      "links_to_source": true,
+      "operation": "search",
+      "primary_search": true,
+      "relevance_excerpts": true
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Generated search summary",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.3, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Generated summaries fail the supported conventional search category; label opposition does not bind that activity.",
+    "expected": {
+      "label": "apparent_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T21",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T21-representation",
+      "url": "https://t21.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "body": "User-agent: *\nDisallow: /catalog\nContent-Usage: train-ai=n\n",
+        "context": {},
+        "kind": "aipref_robots"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=yes\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "crawl-disallowed-attachment",
+    "id": "T21",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Crawl disallowed attachment",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-3.1, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "A05 robots preference does not attach on disallowed /catalog path; raw negative usage versus C yes is apparent only.",
+    "expected": {
+      "label": "apparent_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T22",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T22-representation",
+      "url": "https://t22.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "body": "User-agent: SeparateBot\nContent-Usage: train-ai=n\n",
+        "context": {},
+        "kind": "aipref_robots"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=yes\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "named-agent-exclusion",
+    "id": "T22",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Named agent exclusion",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-3.1, https://www.rfc-editor.org/rfc/rfc9309.html#section-2.2.1, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Native negative preference is in an unrelated named group and not applicable to this actor.",
+    "expected": {
+      "label": "apparent_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T23",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T23-representation",
+      "url": "https://t23.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {
+          "url": null
+        },
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "missing-native-url",
+    "id": "T23",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Missing native url",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Known plus missing URL cannot establish identity.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T24",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T24-representation",
+      "url": "https://t24.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {
+          "agent": null
+        },
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "missing-c-agent",
+    "id": "T24",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Missing c agent",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Known plus missing actor cannot establish identity.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T25",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T25-representation",
+      "url": "https://t25.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {
+          "representation": null
+        },
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "missing-native-representation",
+    "id": "T25",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Missing native representation",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "No known representation for one relevant native declaration.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T26",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T26-representation",
+      "url": "https://t26.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {
+          "episode": null
+        },
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "missing-c-episode",
+    "id": "T26",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Missing c episode",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Absent observation episode cannot be aligned to a known one.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T27",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T27-representation",
+      "url": "https://t27.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {
+          "observed_at": null
+        },
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "missing-time",
+    "id": "T27",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Missing time",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "A missing relevant observation timestamp prevents alignment.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T28",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T28-representation",
+      "url": "https://t28.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {
+          "observed_at": "not-an-observation-time"
+        },
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "malformed-time",
+    "id": "T28",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Malformed time",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "A non-ISO timestamp is not aligned temporal evidence.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T29",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T29-representation",
+      "url": "https://t29.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {
+          "episode": "other-episode"
+        },
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "different-episodes",
+    "id": "T29",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Different episodes",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "A distinct recorded episode does not establish a contemporaneous policy pair.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T30",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T30-representation",
+      "url": "https://t30.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {
+          "observed_at": "2026-10-25T00:06:00Z"
+        },
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "stale-observation",
+    "id": "T30",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Stale observation",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "A six-minute difference exceeds the declared five-minute research alignment window.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T31",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T31-representation",
+      "url": "https://t31.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "repeated-c-declarations",
+    "id": "T31",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Repeated c declarations",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Even repeated identical C lines have no supported general combination semantics in this profile.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T32",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T32-representation",
+      "url": "https://t32.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: PolicyWeaveResearch\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "c-specific-agent",
+    "id": "T32",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "C specific agent",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "A matching physical C agent group is observed, but the pinned C profile does not establish its arbitrary group rules.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T33",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T33-representation",
+      "url": "https://t33.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no, use=reference\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "documented-c-extension",
+    "id": "T33",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Documented c extension",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "use=reference exists in managed docs but is outside this pinned three-key interpretation; do not silently ignore.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T34",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T34-representation",
+      "url": "https://t34.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai="
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "malformed-native-field",
+    "id": "T34",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Malformed native field",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-6.5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Structured Dictionary parse fails; relevant native input remains unknown/uncertain, not permissive.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T35",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T35-representation",
+      "url": "https://t35.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y, train-ai=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: search=no, ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "internal-search-processing",
+    "id": "T35",
+    "scenario": {
+      "exclusive_search_use": true,
+      "generated_summaries": false,
+      "internal_model_processing": true,
+      "links_to_source": true,
+      "operation": "search",
+      "primary_search": true,
+      "relevance_excerpts": true
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Internal search processing",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.3, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "V08 search includes exclusive internal processing but no C override for that internal model use is established.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T36",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T36-representation",
+      "url": "https://t36.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-input=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "direct-url-ambiguity",
+    "id": "T36",
+    "scenario": {
+      "direct_user_input": false,
+      "generative_model": true,
+      "modifies_parameters": false,
+      "operation": "inference",
+      "primary_search": false,
+      "user_url_reference": true
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Direct url ambiguity",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.2, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "V08 issue 249 leaves whether a user URL reference is direct provision unresolved.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T37",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T37-representation",
+      "url": "https://t37.example.test/catalog/item"
+    },
+    "declarations": [],
+    "family": "absence",
+    "id": "T37",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Absence",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "No declarations is no comparable evidence, not permission or validated agreement.",
+    "expected": {
+      "label": "no_comparable_evidence",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T38",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T38-representation",
+      "url": "https://t38.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Usage: train-ai=n\n",
+        "context": {},
+        "kind": "aipref_robots"
+      }
+    ],
+    "family": "native-only-resolution",
+    "id": "T38",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Native only resolution",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Native allow/deny resolves to deny, but no C statement exists; native flag true, no cross-mechanism comparison.",
+    "expected": {
+      "label": "no_comparable_evidence",
+      "native_resolved_disagreement": true
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T39",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T39-representation",
+      "url": "https://t39.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "c-only",
+    "id": "T39",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "C only",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "A C declaration alone supplies no native pair.",
+    "expected": {
+      "label": "no_comparable_evidence",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T40",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T40-representation",
+      "url": "https://t40.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=?0"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "wrong-sf-type",
+    "id": "T40",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Wrong sf type",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-6.5, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Boolean false is not the token n; V08 assigns unknown, not deny.",
+    "expected": {
+      "label": "no_comparable_evidence",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T41",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T41-representation",
+      "url": "https://t41.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=maybe"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=yes\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "unknown-token",
+    "id": "T41",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Unknown token",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-6.5, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Token maybe is unknown, not allow or deny.",
+    "expected": {
+      "label": "no_comparable_evidence",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T42",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T42-representation",
+      "url": "https://t42.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "ai=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "legacy-label",
+    "id": "T42",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Legacy label",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-6.4, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-6.5, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "ai is not a core V08 category, even if a legacy deployment used it.",
+    "expected": {
+      "label": "no_comparable_evidence",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T43",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T43-representation",
+      "url": "https://t43.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: search=yes\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "cross-category-mixture",
+    "id": "T43",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Cross category mixture",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Negative training and positive search are different categories; global raw opposition does not establish a training pair.",
+    "expected": {
+      "label": "no_comparable_evidence",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T44",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T44-representation",
+      "url": "https://t44.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: search=yes\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "no-scenario-category",
+    "id": "T44",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "No scenario category",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Only inference and search preferences were supplied for the training scenario; no comparable training evidence.",
+    "expected": {
+      "label": "no_comparable_evidence",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T45",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T45-representation",
+      "url": "https://t45.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no, search=yes, ai-input=yes\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "vinted-inspired-value-mixture",
+    "id": "T45",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Vinted inspired value mixture",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Supported single wildcard training declarations both deny, with unrelated positive input/search. This is a hypothetical reduction, not a Vinted event.",
+    "expected": {
+      "label": "no_disagreement_established",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T46",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T46-representation",
+      "url": "https://t46.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Usage: train-ai=n\n",
+        "context": {},
+        "kind": "aipref_robots"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "native-resolves-agreement",
+    "id": "T46",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Native resolves agreement",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Native HTTP allow and robots deny resolve to deny, agreeing with C no.",
+    "expected": {
+      "label": "no_disagreement_established",
+      "native_resolved_disagreement": true
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T47",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T47-representation",
+      "url": "https://t47.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "search=y, train-ai=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: search=yes\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "search-override-agreement",
+    "id": "T47",
+    "scenario": {
+      "exclusive_search_use": true,
+      "generated_summaries": false,
+      "internal_model_processing": false,
+      "links_to_source": true,
+      "operation": "search",
+      "primary_search": true,
+      "relevance_excerpts": true
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Search override agreement",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.3, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Search allow dominates category choice in qualifying search, and agrees with C search; raw training deny is irrelevant.",
+    "expected": {
+      "label": "no_disagreement_established",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T48",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T48-representation",
+      "url": "https://t48.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-input=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      },
+      {
+        "context": {
+          "agent": null,
+          "episode": null,
+          "observed_at": null,
+          "representation": null,
+          "url": null
+        },
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      }
+    ],
+    "family": "irrelevant-unobserved-training",
+    "id": "T48",
+    "scenario": {
+      "direct_user_input": false,
+      "generative_model": true,
+      "modifies_parameters": false,
+      "operation": "inference",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Irrelevant unobserved training",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.2, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Matching input preferences remain comparable despite unrelated training with missing identity.",
+    "expected": {
+      "label": "no_disagreement_established",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T49",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T49-representation",
+      "url": "https://t49.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=yes\n",
+        "context": {
+          "agent": "policyweaveresearch"
+        },
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "agent-case",
+    "id": "T49",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Agent case",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Case-insensitive actor identifiers refer to the same crawler; values agree.",
+    "expected": {
+      "label": "no_disagreement_established",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-T50",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "T50-representation",
+      "url": "https://t50.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "context": {
+          "representation": "irrelevant-neutral"
+        },
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=\"y\""
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "neutral-unknown-native",
+    "id": "T50",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "test",
+    "synthetic": true,
+    "title": "Neutral unknown native",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-6.5, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Wrong-typed neutral native input does not override a known deny statement or contaminate its identity.",
+    "expected": {
+      "label": "no_disagreement_established",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-D01",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "D01-representation",
+      "url": "https://d01.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-input=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "dev-negative-input",
+    "id": "D01",
+    "scenario": {
+      "direct_user_input": false,
+      "generative_model": true,
+      "modifies_parameters": false,
+      "operation": "inference",
+      "primary_search": false
+    },
+    "split": "development",
+    "synthetic": true,
+    "title": "Dev negative input",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.2, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Non-user-provided input declines agree.",
+    "expected": {
+      "label": "no_disagreement_established",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-D02",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "D02-representation",
+      "url": "https://d02.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "search=?1"
+          ]
+        ],
+        "kind": "aipref_http"
+      }
+    ],
+    "family": "dev-native-absent-c",
+    "id": "D02",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "development",
+    "synthetic": true,
+    "title": "Dev native absent c",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Only native unknown values produce no pair.",
+    "expected": {
+      "label": "no_comparable_evidence",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-D03",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "D03-representation",
+      "url": "https://d03.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {
+          "agent": "AgentAlpha"
+        },
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-input=yes\n",
+        "context": {
+          "agent": "AgentBeta"
+        },
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "dev-reverse-agent",
+    "id": "D03",
+    "scenario": {
+      "direct_user_input": false,
+      "generative_model": true,
+      "modifies_parameters": false,
+      "operation": "inference",
+      "primary_search": false
+    },
+    "split": "development",
+    "synthetic": true,
+    "title": "Dev reverse agent",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.2, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Known input values oppose across different actors.",
+    "expected": {
+      "label": "apparent_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-D04",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "D04-representation",
+      "url": "https://d04.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=yes, ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "dev-c-duplicate",
+    "id": "D04",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "development",
+    "synthetic": true,
+    "title": "Dev c duplicate",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Duplicate C keys are unsupported, not last-key-wins imported from Structured Fields.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-D05",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "D05-representation",
+      "url": "https://d05.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "search=n"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: search=yes\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "dev-search-missing",
+    "id": "D05",
+    "scenario": {
+      "exclusive_search_use": true,
+      "generated_summaries": false,
+      "internal_model_processing": false,
+      "links_to_source": null,
+      "operation": "search",
+      "primary_search": true,
+      "relevance_excerpts": true
+    },
+    "split": "development",
+    "synthetic": true,
+    "title": "Dev search missing",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.3, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "A conventional-search link fact is absent.",
+    "expected": {
+      "label": "potential_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-D06",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "D06-representation",
+      "url": "https://d06.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=no\n",
+        "context": {
+          "agent": ""
+        },
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "dev-empty-agent",
+    "id": "D06",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "development",
+    "synthetic": true,
+    "title": "Dev empty agent",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Empty relevant agent does not establish identity.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-D07",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "D07-representation",
+      "url": "https://d07.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: /catalog ai-train=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "dev-c-path-form",
+    "id": "D07",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "development",
+    "synthetic": true,
+    "title": "Dev c path form",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "C path-prefix syntax is unsupported in this profile.",
+    "expected": {
+      "label": "indeterminate_interpretation",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-D08",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "D08-representation",
+      "url": "https://d08.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: search=no\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "dev-unrelated-categories",
+    "id": "D08",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "development",
+    "synthetic": true,
+    "title": "Dev unrelated categories",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Input versus search does not create the chosen training pair.",
+    "expected": {
+      "label": "no_comparable_evidence",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-D09",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "D09-representation",
+      "url": "https://d09.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "train-ai=n, search=?1"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Signal: ai-train=yes\n",
+        "context": {},
+        "kind": "cloudflare_robots"
+      }
+    ],
+    "family": "dev-opposition-with-neutral",
+    "id": "D09",
+    "scenario": {
+      "exclusively_non_generative": false,
+      "generative_model": true,
+      "modifies_parameters": true,
+      "operation": "training",
+      "primary_search": false
+    },
+    "split": "development",
+    "synthetic": true,
+    "title": "Dev opposition with neutral",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Training shared witness opposes, with unrelated neutral unknown search ignored.",
+    "expected": {
+      "label": "confirmed_unresolved_conflict",
+      "native_resolved_disagreement": false
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  },
+  {
+    "collection_issues": [],
+    "context": {
+      "agent": "PolicyWeaveResearch",
+      "episode": "controlled-D10",
+      "observed_at": "2026-10-25T00:00:00Z",
+      "representation": "D10-representation",
+      "url": "https://d10.example.test/catalog/item"
+    },
+    "declarations": [
+      {
+        "context": {},
+        "headers": [
+          [
+            "Content-Usage",
+            "ai-use=y"
+          ]
+        ],
+        "kind": "aipref_http"
+      },
+      {
+        "body": "User-agent: *\nContent-Usage: ai-use=n\n",
+        "context": {},
+        "kind": "aipref_robots"
+      }
+    ],
+    "family": "dev-native-resolution-only",
+    "id": "D10",
+    "scenario": {
+      "direct_user_input": false,
+      "generative_model": true,
+      "modifies_parameters": false,
+      "operation": "inference",
+      "primary_search": false
+    },
+    "split": "development",
+    "synthetic": true,
+    "title": "Dev native resolution only",
+    "source": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.2, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-5.1, https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html#section-2, https://blog.cloudflare.com/content-signals-policy/",
+    "rationale": "Native-only input opposition resolves, but no C input is available.",
+    "expected": {
+      "label": "no_comparable_evidence",
+      "native_resolved_disagreement": true
+    },
+    "suite": "phase3",
+    "version": "PW-C60-v1"
+  }
+]

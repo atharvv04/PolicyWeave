@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "author_designed": true,
+  "independent_annotation": false,
+  "profile": "Experimental A05 + V08, C (2025-09-24) single wildcard",
+  "sources": {
+    "A05": "https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html",
+    "V08": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html",
+    "C": "https://blog.cloudflare.com/content-signals-policy/",
+    "CD": "https://developers.cloudflare.com/bots/additional-configurations/managed-robots-txt/",
+    "RFC 9309": "https://www.rfc-editor.org/rfc/rfc9309.html",
+    "RFC 9651": "https://www.rfc-editor.org/rfc/rfc9651.html",
+    "RFC 9110": "https://www.rfc-editor.org/rfc/rfc9110.html"
+  },
+  "suites": {
+    "phase3": {
+      "file": "phase3.json",
+      "version": "PW-C60-v1",
+      "original": "PW-C60-v1",
+      "original_sha256": {
+        "cases.jsonl": "2d3d85e6d18d8e25ed36b5c3c49dee6e9e850924dc37892f99c1b6c6634f1dd0",
+        "gold.jsonl": "60751d4e12afe48f6c0392e76719d89a12b692b73cd6994a19d8eed3977513b4"
+      },
+      "question": "Single-scenario historical labels, test split only",
+      "count": 60,
+      "sha256": "13e12d2286d87c12828a5ab5b960afe349a1466b9e09233f78ec68574b56a056"
+    },
+    "phase4": {
+      "file": "phase4.json",
+      "version": "PW-M24-public-v1",
+      "original": "PW-M24-v1",
+      "original_sha256": {
+        "cases.json": "549b6c9d214bd5f30c376743b1730499678f9b628dc4d2f69067200d321b6629"
+      },
+      "question": "Relations on reconstructed synthetic fixtures",
+      "count": 24,
+      "sha256": "6b4cb28ecf1705e5ad6e994fff2b73cfb4cf1e56e9f83acb6e7ae74f93f0b98a"
+    },
+    "phase5": {
+      "file": "phase5.json",
+      "version": "PW-I5-v1",
+      "original": "PW-I5-v1",
+      "original_sha256": {
+        "families.json": "7496c080ab04a83a6404c25b92b3a5fabdd73e0d23f56759b8ed5701a6989ebf",
+        "cases.json": "5db6b87f6178a1d1e43fd929c48f6b36758083e1997deb664104d525cd0f3053"
+      },
+      "question": "Complete states and partial confirmation safety",
+      "count": 45,
+      "sha256": "01ba899972cb1ed7da1feedef9dcd1a23ab64fe8719be0539acacb19f1e791e4"
+    },
+    "phase6": {
+      "file": "phase6.json",
+      "version": "PW-W6-v1",
+      "original": "PW-W6-v1",
+      "original_sha256": {
+        "cases.json": "ed089185ec4a2fe0e4da7c3b1e50afd66ab40c068522d048fc1b956e41c4aefe"
+      },
+      "question": "Existence in listed finite domains",
+      "count": 18,
+      "sha256": "5b188fed23f70ab949774f187b1953119b8f6891c594fb0409dd26c04ff122a4"
+    }
+  }
+}
